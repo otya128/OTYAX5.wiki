@@ -92,6 +92,8 @@ COMMONは付ける
 |SetWindowBackColor WND,RGB|ウィンドウの背景色を設定|
 |SetWindowBackColor(WND)|ウィンドウの背景色を取得|
 |GetBackColor()|ウィンドウのデフォルト背景色を取得|
+|GetWindowMinSize WND OUT W,H|ウィンドウの最小サイズを取得(リサイズ用)|
+|SetWindowMinSize WND,W,H|ウィンドウの最小サイズを設定(リサイズ用)|
 ### Graphic
 |関数|説明|
 |---|---|
