@@ -93,6 +93,10 @@ COMMONは付ける
 |GPRINTWindowCC WND,X,Y,STR$,PAL|コンソール色で文字を表示|
 |GPRINTWindow WND,X,Y,STR$,COL||
 |GPRINTBWindow WND,X,Y,STR$,COL,BC|背景色を指定してGPRINT|
+|GPUTCHRWindow WND,X,Y,A,COL||
+|GPUTCHRSizeWindow WND,X,Y,A,SX,SY,COL|サイズ(SX:SY)を指定してGPUTCHR|
+|GPUTCHRSize1Window WND,X,Y,A,SX,COL|サイズ(S:S)を指定してGPUTCHR|
+|GPUTCHRBWindow WND,X,Y,A,COL,BC|背景色を指定してGPUTCHR|
 |GLOADWindow WND,X,Y,W,H,IMG[],FLG,MODE||
 |GCOPYWindow WND...|廃止予定|
 ## 標準GUI部品
