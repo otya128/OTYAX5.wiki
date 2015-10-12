@@ -74,6 +74,9 @@ COMMONは付ける
 |GetPrevWindow(WND)|次のウィンドウ(後面)を取得,失敗したら0が返る|
 |GetParentWindow(WND)|親ウィンドウを取得|
 |GetChildWindow(WND)|子ウィンドウを取得(一番後ろ)|
+|GetControl(WND)|ウィンドウのコントロールを取得|
+|IsFocusWindow(WND)|ウィンドウがフォーカスされていればTRUE|
+|IsActiveWindow(WND)|ウィンドウがアクティブであればTRUE|
 |ShowWindow(WND)|非表示ウィンドウを表示させる|
 |HideWindow(WND)|ウィンドウを非表示にする(bug?)|
 |GetBackColor()|ウィンドウのデフォルト背景色を取得|
@@ -82,6 +85,7 @@ COMMONは付ける
 |---|---|
 |GBeginWindow(WND)|描画開始を明示的に宣言する|
 |GEndWindow(WND)|描画終了を明示的に宣言する|
+|SetWindowDrawPos WND,X,Y|描画の始点を変更(デフォルトで(0,0)|
 |GPSETWindow WND,X,Y,COL|ウィンドウに点を書く|
 |GFILLWindow WND,X,Y,X2,Y2,COL||
 |GBOXWindow WND,X,Y,X2,Y2,COL||
