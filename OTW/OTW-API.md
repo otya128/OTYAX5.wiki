@@ -283,5 +283,7 @@ OTW5.0-20現在実装途中
 |RTESetAlignRight WND||
 |RTESetFontSize WND||
 ## ダイアログ
+|関数|説明|
+|---|---|
 |SaveFileDialog(OWNER,TYPE$)|今の所TYPEはTXTまたはDATのみ|
 |OpenFileDialog(OWNER,TYPE$)|今の所TYPEはTXTまたはDATのみ|
