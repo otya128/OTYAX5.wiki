@@ -45,8 +45,11 @@ COMMONは付ける
 |CheckWindow(WND)|ウィンドウが正常化を確認|
 |WindowBackFlag()|NewWindowで指定するフラグ, ウィンドウを後ろに配置する|
 |WindowFrontFlag()|NewWindowで指定するフラグ, ウィンドウを前に配置する|
+|WindowHideFlag()|NewWindowで指定するフラグ, ウィンドウを非表示にする|
 |NewWindow CTL,NAME$,X,Y,WIDTH,HEIGHT,PARENT,FLG OUT WND,ERR|コントロールと名前と座標とサイズと親ウィンドウとフラグを使ってウィンドウを作成|
 |NewTopLevelWindow CTL,NAME$,WIDTH,HEIGHT OUT WND,ERR|コントロールと名前とサイズを使ってウィンドウを作成|
+|WindowResizableStyle()|...|
+|WindowHideStyle()|...|
 |FrontWindow(WND)|ウィンドウを手前に持ってくる|
 |MoveWindow(WND,X,Y)|ウィンドウを指定座標に持っていく|
 |SendWindowEvent(WND,TYPE,A1,A2)|ウィンドウへイベントを送信|
@@ -75,6 +78,7 @@ COMMONは付ける
 |GPRINTWindowCC WND,X,Y,STR$,PAL|コンソール色で文字を表示|
 |GPRINTWindow WND,X,Y,STR$,COL||
 |GLOADWindow WND,X,Y,W,H,IMG[],FLG,MODE||
+|GCOPYWindow WND...|廃止予定|
 ## 標準GUI部品
 |関数|説明|
 |---|---|
@@ -155,6 +159,7 @@ COMMONは付ける
 |NewVScrollBar PARENT,SIZ OUT WND,E||
 |SetScrollBarSize WND,SIZ||
 |SetScrollBarPostion WND,POS|->Position| 
+### NumUpDown
 
 ## Menu
 |関数|説明|
