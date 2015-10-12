@@ -188,7 +188,8 @@ COMMONは付ける
 ### NumUpDown
 ||
 |---|
-||
+|GetNumUpDownValue(WND)|NumUpDownの値を取得|
+|SetNumUpDownRange WND,MIN,MAX|NumUpDownの範囲を設定|
 ### DropDownList
 未実装
 
