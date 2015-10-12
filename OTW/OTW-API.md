@@ -57,6 +57,8 @@ COMMONは付ける
 |WindowHideStyle()|非表示にさせるフラグ|
 |FrontWindow(WND)|ウィンドウを手前に持ってくる|
 |MoveWindow(WND,X,Y)|ウィンドウを指定座標に持っていく|
+|ResizeWindow(WND,W,H)|ウィンドウをリサイズ|
+|MoveResizeWindow(WND,W,H)|ウィンドウを移動してリサイズ|
 |SendWindowEvent(WND,TYPE,A1,A2)|ウィンドウへイベントを送信|
 |RepaintWindow(WND)|ウィンドウへ再描画イベントを送信|
 |CallBaseControlHandler(WND,CTL,TYPE,A1,A2)|(イベントのハンドラーで)親ハンドラを呼び出し|
