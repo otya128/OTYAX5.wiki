@@ -67,6 +67,9 @@ COMMONは付ける
 |GetPrevWindow(WND)|次のウィンドウ(後面)を取得,失敗したら0が返る|
 |GetParentWindow(WND)|親ウィンドウを取得|
 |GetChildWindow(WND)|子ウィンドウを取得(一番後ろ)|
+|ShowWindow(WND)|非表示ウィンドウを表示させる|
+|HideWindow(WND)|ウィンドウを非表示にする(bug?)|
+|GetBackColor()|ウィンドウのデフォルト背景色を取得|
 ### Graphic
 |関数|説明|
 |---|---|
@@ -151,6 +154,12 @@ COMMONは付ける
 |---|---|
 |Paint|ボタンを描画|
 |LMouseUp|親ウィンドウにNotifを送信|
+
+#### 操作
+|関数|説明|
+|SetButtonAlignLeft WND|ボタンの文字を左寄りにする|
+|SetButtonAlignRight WND|ボタンの文字を右寄りにする|
+|SetButtonAlignCenter WND|ボタンの文字を中央に配置する|
 ### Label
 ### Scroll 
 |関数|説明|
@@ -160,6 +169,11 @@ COMMONは付ける
 |SetScrollBarSize WND,SIZ||
 |SetScrollBarPostion WND,POS|->Position| 
 ### NumUpDown
+||
+|---|
+||
+### DropDownList
+未実装
 
 ## Menu
 |関数|説明|
