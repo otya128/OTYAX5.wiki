@@ -1,6 +1,6 @@
 # OTYA WINDOW SYSTEM(OTW)
 開発中
-(OTW5.0-11)
+(OTW5.0-20)
 ボタンもテキストボックスもみんなウィンドウ
 ## Control
 |関数|説明|
