@@ -188,6 +188,9 @@ COMMONは付ける
 |SetButtonAlignLeft WND|ボタンの文字を左寄りにする|
 |SetButtonAlignRight WND|ボタンの文字を右寄りにする|
 |SetButtonAlignCenter WND|ボタンの文字を中央に配置する|
+|IsCheckedButton(WND)|トグルボタンをチェックされているか|
+|UnCheckButton WND|トグルボタンをチェックさせない|
+|CheckButton WND|トグルボタンがチェックさせる|
 ### Label
 ### Scroll
 |関数|説明|
