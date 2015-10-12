@@ -178,19 +178,26 @@ COMMONは付ける
 |SetButtonAlignRight WND|ボタンの文字を右寄りにする|
 |SetButtonAlignCenter WND|ボタンの文字を中央に配置する|
 ### Label
-### Scroll 
+### Scroll
 |関数|説明|
 |---|---|
 |GetVScrollBarControl()|縦スクロールバーコントロールを取得|
 |NewVScrollBar PARENT,SIZ OUT WND,E||
 |SetScrollBarSize WND,SIZ||
-|SetScrollBarPostion WND,POS|->Position| 
+|SetScrollBarPostion WND,POS|->Position|
+### ListBox
+|関数|説明|
+|---|---|
+|AddListBoxItem WND,ITEM$|リストボックスにITEM$を追加|
+|ListBoxChItem()|選択アイテムが変化すると親ウィンドウにNotif(A1=WND,A2=ListBoxChItem)を送る|
+|GetListBoxSelectedText$(WND)|リストボックスで選択されているアイテム名を取得|
+|SetChItemListBoxNotif WND,F|選択アイテムが変化すると親ウィンドウにNotif(A1=WND,A2=ListBoxChItem)を送るかどうか|
 ### NumUpDown
 ||
 |---|
 |GetNumUpDownValue(WND)|NumUpDownの値を取得|
 |SetNumUpDownRange WND,MIN,MAX|NumUpDownの範囲を設定|
-### DropDownList
+### DropDownList (DROPDOWNLIST)
 未実装
 
 ## Menu
