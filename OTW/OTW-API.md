@@ -10,6 +10,7 @@
 |ExtendControl NAME$,PARENT OUT CTL,ERR|既存のコントロール(Windowなど)を継承|
 |CheckControl(CTL)|コントロールが正常かを確認|
 |DeleteControl(CTL)|コントロールを削除|
+|FindControl(NAME$)|文字列を使ってコントロールを取得|
 ### Handler
 Handlerの書式
 COMMONは付ける
@@ -23,8 +24,16 @@ COMMONは付ける
 |SetControlLMouseDownHandler(CTL,HANDLER$)|左クリック(ボタンが押されたとき)のイベントを処理する関数の登録|X|Y|
 |SetControlMouseMoveHandler(CTL,HANDLER$)|マウスが移動したときのイベントを処理する関数の登録|XY|マウスの状態|
 |SetControlNotificationHandler(CTL,HANDLER$)|通知(ボタンがクリックされた、Enterが押された)など|~~そのウィンドウのVar0~~そのウィンドウのWND||
+|SetControlNotifHandler(CTL,HANDLER$)|=SetControlNotificationHandler|||
 |SetControlKeyHandler(CTL,HANDLER$)|キーが押されたとき|BUTTON()から特殊キーを覗いた値||
 |SetCotrolChFocusHandler(CTL,HANDLER$)|フォーカスが変わった時|フォーカスが移ったらTRUE||
+|SetContorolButtonHandler(CTL,HANDLER$)||||
+|SetContorolCreateHandler(CTL,HANDLER$)||||
+|SetContorolStrNotifHandler(CTL,HANDLER$)||||
+|SetContorolDeleteHandler(CTL,HANDLER$)||||
+|SetContorolLDoubleClickHandler(CTL,HANDLER$)||||
+|SetContorolMouseLeaveHandler(CTL,HANDLER$)||||
+|SetContorolResizeHandler(CTL,HANDLER$)||||
 ### マウスの状態
 ```
    10
@@ -188,6 +197,7 @@ COMMONは付ける
 ### ListBox
 |関数|説明|
 |---|---|
+|GetListBoxControl()|リストボックスのコントロールを取得|
 |AddListBoxItem WND,ITEM$|リストボックスにITEM$を追加|
 |ListBoxChItem()|選択アイテムが変化すると親ウィンドウにNotif(A1=WND,A2=ListBoxChItem)を送る|
 |GetListBoxSelectedText$(WND)|リストボックスで選択されているアイテム名を取得|
@@ -195,6 +205,7 @@ COMMONは付ける
 ### NumUpDown
 ||
 |---|
+|GetNumUpDowCnontrol()|NumUpDownのコントロールを取得|
 |GetNumUpDownValue(WND)|NumUpDownの値を取得|
 |SetNumUpDownRange WND,MIN,MAX|NumUpDownの範囲を設定|
 ### DropDownList (DROPDOWNLIST)
