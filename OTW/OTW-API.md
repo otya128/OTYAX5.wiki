@@ -89,8 +89,10 @@ COMMONは付ける
 |GPSETWindow WND,X,Y,COL|ウィンドウに点を書く|
 |GFILLWindow WND,X,Y,X2,Y2,COL||
 |GBOXWindow WND,X,Y,X2,Y2,COL||
+|GetConsolePalette(PAL)|コンソールの色を取得|
 |GPRINTWindowCC WND,X,Y,STR$,PAL|コンソール色で文字を表示|
 |GPRINTWindow WND,X,Y,STR$,COL||
+|GPRINTBWindow WND,X,Y,STR$,COL,BC|背景色を指定してGPRINT|
 |GLOADWindow WND,X,Y,W,H,IMG[],FLG,MODE||
 |GCOPYWindow WND...|廃止予定|
 ## 標準GUI部品
