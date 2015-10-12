@@ -149,15 +149,43 @@ COMMONは付ける
 |LMouseUp|親ウィンドウにNotifを送信|
 ### Label
 ### Scroll 
+|関数|説明|
+|---|---|
 |GetVScrollBarControl()|縦スクロールバーコントロールを取得|
 |NewVScrollBar PARENT,SIZ OUT WND,E||
 |SetScrollBarSize WND,SIZ||
 |SetScrollBarPostion WND,POS|->Position| 
 
+## Menu
+|関数|説明|
+|---|---|
+|NewMenu OUT MENU,E||
+|SetMenuBar WND,MENU|未実装|
+|ShowMenu MENU,WND|未実装,引数の順番が定まっていない|
+|GetWindowMenu(WND)||
+|AddMenuItem MENU,STR$,IVAR||
+|AddMenuItemSeparator MENU||
+|CheckMenu(MENU)||
+|NewTopLevelMenuWindow CTL,NAME$,WIDTH,HEIGHT OUT WND,ERR||
+## Window Group
+|関数|説明|
+|---|---|
+|JoinWindowGroup(WND,WND2)||
+|LeaveWindowGroup WND|未実装|
+|GetWindowGroupOwner(WND)||
+## Dialog
+|関数|説明|
+|---|---|
+|NewDialogBox(CTL,NAME$,WIDTH,HEIGHT,OWNER,FLAG)||
+|NewModalDialogBox(CTL,NAME$,WIDTH,HEIGHT,OWNER)||
+|NewModelessDialogBox(CTL,NAME$,WIDTH,HEIGHT,OWNER)||
 ## WindowOP
 ウィンドウに対しての操作を効率化する
 子ウィンドウを一々削除していたら再描画リクエストが一々確認されたりして非常に遅い
 それをEndWindowOPでまとめてやる
+
+|関数|説明|
+|---|---|
 |BeginWindowOP(WND)||
 |EndWindowOP(WND)||
 |MoveWindow2(WND,X,Y)|->MoveWindowOP(WND,X,Y)|
