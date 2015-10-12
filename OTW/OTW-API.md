@@ -11,6 +11,7 @@
 |CheckControl(CTL)|コントロールが正常かを確認|
 |DeleteControl(CTL)|コントロールを削除|
 |FindControl(NAME$)|文字列を使ってコントロールを取得|
+|IsControlExtend(CTL,PARENT)|CTLコントロールとPARENTコントロールが継承関係にあるかどうか|
 ### Handler
 Handlerの書式
 COMMONは付ける
