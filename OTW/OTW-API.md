@@ -293,3 +293,20 @@ OTW5.0-20現在実装途中
 |---|---|
 |SaveFileDialog(OWNER,TYPE$)|今の所TYPEはTXTまたはDATのみ|
 |OpenFileDialog(OWNER,TYPE$)|今の所TYPEはTXTまたはDATのみ|
+## Clipboard
+**不完全実装**
+
+|関数|説明|
+|---|---|
+|ClearClipboard|クリップボードを初期化|
+|ClipboardContainsText()|クリップボードに文字列が格納されているか|
+|ClipboardGetText$()|クリップボードに格納された文字列を取得(無ければ空文字)|
+|ClipboardSetText V$|クリップボードに文字列を格納|
+## Image
+**不完全実装**
+
+|関数|説明|
+|---|---|
+|NewImage WIDTH,HEIGHT OUT IMG,E|画像を作成|
+|CheckImage(IMG)|画像が正常か確認|
+|DeleteImage(IMG)|画像を削除|
