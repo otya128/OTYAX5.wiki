@@ -48,8 +48,13 @@ COMMONは付ける
 |WindowHideFlag()|NewWindowで指定するフラグ, ウィンドウを非表示にする|
 |NewWindow CTL,NAME$,X,Y,WIDTH,HEIGHT,PARENT,FLG OUT WND,ERR|コントロールと名前と座標とサイズと親ウィンドウとフラグを使ってウィンドウを作成|
 |NewTopLevelWindow CTL,NAME$,WIDTH,HEIGHT OUT WND,ERR|コントロールと名前とサイズを使ってウィンドウを作成|
-|WindowResizableStyle()|...|
-|WindowHideStyle()|...|
+|NewStyleWindowArg CTL,NAME$,X,Y,WIDTH,HEIGHT,PARENT,FLG,STYLE,A1,A2|引数を使ってスタイル指定されたウィンドウ作成|
+|NewStyleWindow CTL,NAME$,X,Y,WIDTH,HEIGHT,PARENT,FLG,STYLE|スタイル指定されたウィンドウ作成|
+|NewTopLevelStyleWindowArg CTL,NAME$,WIDTH,HEIGHT,FLG,STYLE,A1,A2|引数を使ってスタイル指定されたトップレベルウィンドウ作成|
+|NewTopLevelStyleWindow CTL,NAME$,WIDTH,HEIGHT,FLG,STYLE|スタイル指定されたトップレベルウィンドウ作成|
+|WindowMenuStyle()|メニュー付きにさせるフラグ|
+|WindowResizableStyle()|リサイズ可能にさせるフラグ|
+|WindowHideStyle()|非表示にさせるフラグ|
 |FrontWindow(WND)|ウィンドウを手前に持ってくる|
 |MoveWindow(WND,X,Y)|ウィンドウを指定座標に持っていく|
 |SendWindowEvent(WND,TYPE,A1,A2)|ウィンドウへイベントを送信|
