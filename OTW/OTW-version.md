@@ -1,84 +1,112 @@
 # OTW5.0-21
-&bold(){�������[�X}
-## �ύX�_
- PAINT�ŗV�񂾂܂ܖ��C��
- MoveWindow�ŊԈႦ��OTW_DrawMap���x�Ă�ł���
-�C��
+**未リリース**
+## 変更点
+```
+ PAINTで遊んだまま未修正
+ MoveWindowで間違えてOTW_DrawMapを二度呼んでいる
+```
+修正
 # OTW5.0-20
-## �ύX�_
-�^�X�N�o�[(TSKBAR)���Ƃ肠���������ڂ��������
-NewMenu�Ń��j���[�����蓖�Ă��Ȃ����ɃG���[MENU_NOALLOC���o���悤��
-### �ǉ�������
+## 変更点
+タスクバー(TSKBAR)をとりあえず見た目だけ作った
+NewMenuでメニューを割り当てられない時にエラーMENU_NOALLOCを出すように
+### 追加しかけ
 + DROPDOWNLIST
-## �ǉ�
+
+## 追加
+|関数|説明|
+|---|---|
 |ShowWindow(WND)||
 |HideWindow(WND)||
+```
  OTW5.0-1E
  TODO:
  SetWindowVisible WND,FLG
  GetWindowVisible(WND)
-�Y��Ă���
-|GetBackColor()|�F�R�[�h|
+```
+
+忘れている
+
+|関数|説明|
+|---|---|
+|GetBackColor()|色コード|
 |SetButtonAlignLeft WND||
 |SetButtonAlignRight WND||
 |SetButtonAlignCenter WND||
-## �o�O
-PAINT�ŗV�񂾂܂ܖ��C��
-MoveWindow�ŊԈႦ��OTW_DrawMap���x�Ă�ł���
+## バグ
+PAINTで遊んだまま未修正
+MoveWindowで間違えてOTW_DrawMapを二度呼んでいる
 # OTW5.0-1F
-## �ύX�_
-OTYDOC�̃o�O�C��
-�Α̕`�������ɍ�����,�������C��
-�`��̎n�_��ύX�\�ɂ��鏀��
-## �ǉ�
+## 変更点
+OTYDOCのバグ修正
+斜体描画をさらに高速化,向きを修正
+描画の始点を変更可能にする準備
+## 追加
 GCOPYWindow
 # OTW5.0-1E
-���u���Ă��猋�\�o�[�W�����i��ł�
-## �ύX�_
-OTYDOC�̃o�O�C��
-OTYDOC���܂Ƃ��Ɏg����悤�ɂȂ���
+放置してたら結構バージョン進んでた
+## 変更点
+OTYDOCのバグ修正
+
+OTYDOCがまともに使えるようになった
+
 GetWindowX(WND)	
+
 GetWindowY(WND)
-����΍��W��Ԃ��Ă��������C��
-��ɔ�\���̃E�B���h�E�������\��
-## �ǉ�
-NumUpDown�R���g���[��(spin box,spinner)
+
+が絶対座標を返していた問題を修正
+
+常に非表示のウィンドウが生成可能に
+## 追加
+NumUpDownコントロール(spin box,spinner)
 WindowHideFlag()
 WindowHideStyle()
 TODO:
 SetWindowVisible WND,FLG
 GetWindowVisible(WND)
 # OTW5.0-19
-## �ǉ�
-���j���[
-�E�B���h�E�O���[�v
-�_�C�A���O
-ControlCreateHandler
+## 追加
++ メニュー
++ ウィンドウグループ
++ ダイアログ
++ ControlCreateHandler
+
 ### Menu
+|関数|説明|
+|---|---|
 |NewMenu OUT MENU,E||
-|SetMenuBar WND,MENU|������|
-|ShowMenu MENU,WND|������,�����̏��Ԃ���܂��Ă��Ȃ�|
+|SetMenuBar WND,MENU|未実装|
+|ShowMenu MENU,WND|未実装,引数の順番が定まっていない|
 |GetWindowMenu(WND)||
 |AddMenuItem MENU,STR$,IVAR||
 |AddMenuItemSeparator MENU||
 |CheckMenu(MENU)||
 |NewTopLevelMenuWindow CTL,NAME$,WIDTH,HEIGHT OUT WND,ERR||
 ### Window Group
+|関数|説明|
+|---|---|
 |JoinWindowGroup(WND,WND2)||
-|LeaveWindowGroup WND|������|
+|LeaveWindowGroup WND|未実装|
 |GetWindowGroupOwner(WND)||
 ### Dialog
+|関数|説明|
+|---|---|
 |NewDialogBox(CTL,NAME$,WIDTH,HEIGHT,OWNER,FLAG)||
 |NewModalDialogBox(CTL,NAME$,WIDTH,HEIGHT,OWNER)||
 |NewModelessDialogBox(CTL,NAME$,WIDTH,HEIGHT,OWNER)||
 ### Event
+|関数|説明|
+|---|---|
 |SetControlCreateHandler(CTL,HANDLER$)||
-## �C��
-�E�B���h�E�̍��W��-�̎��ɃG���[���o��̂�s���S�ɏC��(�q�E�B���h�E���������Ă���ƃG���[)
+## 修正
+ウィンドウの座標が-の時にエラーが出るのを不完全に修正(子ウィンドウを所持しているとエラー)
 # OTW5.0-18
-## �ǉ�
-OTYFIL�ɃX�N���[���o�[��ǉ�
-|GetVScrollBarControl()|�c�X�N���[���o�[�R���g���[�����擾|
+## 追加
+OTYFILにスクロールバーを追加
+
+|関数|説明|
+|---|---|
+|GetVScrollBarControl()|縦スクロールバーコントロールを取得|
 |NewVScrollBar PARENT,SIZ OUT WND,E||
 |SetScrollBarSize WND,SIZ||
 |SetScrollBarPostion WND,POS|->Position| 
@@ -90,15 +118,18 @@ OTYFIL�ɃX�N���[���o�[��ǉ�
 |GetChildWindow(WND)||
 
 ### WindowOP
-�E�B���h�E�ɑ΂��Ă̑��������������
-�q�E�B���h�E����X�폜���Ă�����ĕ`�惊�N�G�X�g����X�m�F���ꂽ�肵�Ĕ��ɒx��
-�����EndWindowOP�ł܂Ƃ߂Ă��
+ウィンドウに対しての操作を効率化する
+子ウィンドウを一々削除していたら再描画リクエストが一々確認されたりして非常に遅い
+それをEndWindowOPでまとめてやる
+
+|関数|説明|
+|---|---|
 |BeginWindowOP(WND)||
 |EndWindowOP(WND)||
 |MoveWindow2(WND,X,Y)|->MoveWindowOP(WND,X,Y)|
 ## ToDo
-OTYFIL�Ńt�@�C�����J����悤��
-���X�N���[���o�[
-�X�N���[���o�[�̈ړ����{�^���ȊO�ŏo����悤��
-MOUSEMOVE�ł̈ړ����͈͊O�ł��N���b�N���Ă���ꍇ�͎擾�o����悤��
-���j���[�̎���
++ OTYFILでファイルを開けるように
++ 横スクロールバー
++ スクロールバーの移動をボタン以外で出来るように
++ MOUSEMOVEでの移動が範囲外でもクリックしている場合は取得出来るように
++ メニューの実装
