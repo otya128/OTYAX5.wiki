@@ -58,6 +58,12 @@ COMMONは付ける
 |GetWindowWidth(WND)|ウィンドウの幅を取得|
 |GetWindowHeight(WND)|ウィンドウの高さを取得|
 |GetWinVer$()|バージョンを取得("5.0"など)|
+|GetWindowX(WND)|ウィンドウのX座標を取得|
+|GetWindowY(WND)|ウィンドウのY座標を取得|
+|GetNextWindow(WND)|次のウィンドウ(前面)を取得,失敗したら0が返る|
+|GetPrevWindow(WND)|次のウィンドウ(後面)を取得,失敗したら0が返る|
+|GetParentWindow(WND)|親ウィンドウを取得|
+|GetChildWindow(WND)|子ウィンドウを取得(一番後ろ)|
 ### Graphic
 |関数|説明|
 |---|---|
@@ -141,3 +147,17 @@ COMMONは付ける
 |---|---|
 |Paint|ボタンを描画|
 |LMouseUp|親ウィンドウにNotifを送信|
+### Label
+### Scroll 
+|GetVScrollBarControl()|縦スクロールバーコントロールを取得|
+|NewVScrollBar PARENT,SIZ OUT WND,E||
+|SetScrollBarSize WND,SIZ||
+|SetScrollBarPostion WND,POS|->Position| 
+
+## WindowOP
+ウィンドウに対しての操作を効率化する
+子ウィンドウを一々削除していたら再描画リクエストが一々確認されたりして非常に遅い
+それをEndWindowOPでまとめてやる
+|BeginWindowOP(WND)||
+|EndWindowOP(WND)||
+|MoveWindow2(WND,X,Y)|->MoveWindowOP(WND,X,Y)|
