@@ -27,14 +27,14 @@ COMMONは付ける
 |SetControlNotificationHandler(CTL,HANDLER$)|通知(ボタンがクリックされた、Enterが押された)など|~~そのウィンドウのVar0~~そのウィンドウのWND||
 |SetControlNotifHandler(CTL,HANDLER$)|=SetControlNotificationHandler|||
 |SetControlKeyHandler(CTL,HANDLER$)|キーが押されたとき|BUTTON()から特殊キーを覗いた値||
-|SetCotrolChFocusHandler(CTL,HANDLER$)|フォーカスが変わった時|フォーカスが移ったらTRUE||
-|SetContorolButtonHandler(CTL,HANDLER$)||||
-|SetContorolCreateHandler(CTL,HANDLER$)||||
-|SetContorolStrNotifHandler(CTL,HANDLER$)||||
-|SetContorolDeleteHandler(CTL,HANDLER$)||||
-|SetContorolLDoubleClickHandler(CTL,HANDLER$)||||
-|SetContorolMouseLeaveHandler(CTL,HANDLER$)||||
-|SetContorolResizeHandler(CTL,HANDLER$)||||
+|SetControlChFocusHandler(CTL,HANDLER$)|フォーカスが変わった時|フォーカスが移ったらTRUE||
+|SetControlButtonHandler(CTL,HANDLER$)||||
+|SetControlCreateHandler(CTL,HANDLER$)||||
+|SetControlStrNotifHandler(CTL,HANDLER$)||||
+|SetControlDeleteHandler(CTL,HANDLER$)||||
+|SetControlLDoubleClickHandler(CTL,HANDLER$)||||
+|SetControlMouseLeaveHandler(CTL,HANDLER$)||||
+|SetControlResizeHandler(CTL,HANDLER$)||||
 ### マウスの状態
 ```
    10
