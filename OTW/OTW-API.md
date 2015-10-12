@@ -89,6 +89,8 @@ COMMONは付ける
 |IsActiveWindow(WND)|ウィンドウがアクティブであればTRUE|
 |ShowWindow(WND)|非表示ウィンドウを表示させる|
 |HideWindow(WND)|ウィンドウを非表示にする(bug?)|
+|SetWindowBackColor WND,RGB|ウィンドウの背景色を設定|
+|SetWindowBackColor(WND)|ウィンドウの背景色を取得|
 |GetBackColor()|ウィンドウのデフォルト背景色を取得|
 ### Graphic
 |関数|説明|
