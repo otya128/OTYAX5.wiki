@@ -249,3 +249,39 @@ COMMONは付ける
 |BeginWindowOP(WND)||
 |EndWindowOP(WND)||
 |MoveWindow2(WND,X,Y)|->MoveWindowOP(WND,X,Y)|
+## 拡張コントロール群
+標準コントロールの機能拡張版
+### TextBoxEx
+複数行編集、シンタックスハイライトに対応した拡張版
+
+|関数|説明|
+|---|---|
+|GetTextBoxExControl()||
+|TextBoxExSetText WND,TXT$||
+|TextBoxGetText  WND OUT TXT$||
+|SetTextBoxExPRGMode WND,FLG||
+### RICHTEXTEDITOR
+OTW5.0-20現在実装途中
+
+|関数|説明|
+|---|---|
+|RichTextBold()|フラグ|
+|RichTextItalic()|フラグ|
+|RichTextStrike()|フラグ|
+|RichTextUnderline()|フラグ|
+|RICHTEXTWindow WND,X,Y,C,STYLE,SIZE,COL|RICHTEXTを表示|
+
+|関数|説明|
+|---|---|
+|RTESetBold WND,F||
+|RTESetItalic WND,F||
+|RTESetStrike WND,F||
+|RTESetUnderline WND,F||
+|RTESetTextColor WND,COL||
+|RTESetAlignLeft WND||
+|RTESetAlignCenter WND||
+|RTESetAlignRight WND||
+|RTESetFontSize WND||
+## ダイアログ
+|SaveFileDialog(OWNER,TYPE$)|今の所TYPEはTXTまたはDATのみ|
+|OpenFileDialog(OWNER,TYPE$)|今の所TYPEはTXTまたはDATのみ|
