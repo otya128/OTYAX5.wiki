@@ -9,6 +9,9 @@
 
 + AddMenuItemSeparator MENU実装
 + メニューで特定条件の時選択されても描画が更新されなかった問題を修正
++ 影付きウィンドウを実装(OTW_ENABLE_SHADOW)
+++ SetWindowOption("ENABLE_SHADOW",TRUE)実装したい
++++ CALL "WinOptSet"+"ENABLE_SHADOW",TRUEのような実装
 
 # OTW5.0-20
 ## 変更点
