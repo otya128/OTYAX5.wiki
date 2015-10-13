@@ -6,6 +6,10 @@
  MoveWindowで間違えてOTW_DrawMapを二度呼んでいる
 ```
 修正
+
++ AddMenuItemSeparator MENU実装
++ メニューで特定条件の時選択されても描画が更新されなかった問題を修正
+
 # OTW5.0-20
 ## 変更点
 タスクバー(TSKBAR)をとりあえず見た目だけ作った
