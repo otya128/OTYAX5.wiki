@@ -235,6 +235,7 @@ COMMONは付ける
 |AddMenuItemSeparator MENU||
 |CheckMenu(MENU)||
 |NewTopLevelMenuWindow CTL,NAME$,WIDTH,HEIGHT OUT WND,ERR||
+|ShowContextMenu MENU,WND|コンテキストメニューを表示|
 ## Window Group
 |関数|説明|
 |---|---|
