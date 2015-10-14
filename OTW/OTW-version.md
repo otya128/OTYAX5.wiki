@@ -13,8 +13,12 @@
 + 影付きウィンドウを実装(OTW_ENABLE_SHADOW)
  + SetWindowOption("ENABLE_SHADOW",TRUE)実装したい
   + CALL "WinOptSet"+"ENABLE_SHADOW",TRUEのような実装
++ コンテキストメニューの実装
 + スクロールバーで稀に0除算エラーが出る問題をとりあえず修正
 
+|関数|説明|
+|---|---|
+|ShowContextMenu MENU,WND|コンテキストメニューを表示|
 # OTW5.0-20
 ## 変更点
 タスクバー(TSKBAR)をとりあえず見た目だけ作った
