@@ -8,7 +8,7 @@ GUI配置->中間ファイル->プチコンコード生成
 いっそJSONやXMLパーサを書く
 ### JSON
 ``ParseJSONAsync(CALLBACK$,STR$)``
-
+``(OTYAX)CallFunction1(PRC,FUNC$,ARG1)プロセスPRCとしてFUNC$を呼ぶ?``
 JSONをパースしてコールバック関数を呼ぶ.(引数:JSON)
 
 JSONのサイズが小さければ同期的な動作.
