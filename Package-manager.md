@@ -1,5 +1,9 @@
 # OTYAX Package manager
 名称未定
+* tabag nanasi
+* teapack tosuke
+* teabucket nanasi
+* Qse citringo
 とりあえずpmというコマンドであると仮定
 ```
 pm install packagename
@@ -8,6 +12,7 @@ pm uninstall packagename
 アンインストール
 pm uninstall -f packagename
 構成するファイルを削除する
+remove(ななし案)
 pm upgrade
 更新する
 pm creare -description hogehoge -depend OTW * -file DAT:XXXX.GRP -program TXT:HOGE
