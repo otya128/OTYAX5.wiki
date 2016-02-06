@@ -3,7 +3,7 @@
 とりあえずpmというコマンドであると仮定
 ```
 pm install packagename
-インスト
+インストール
 pm uninstall packagename
 アンインストール
 pm uninstall -f packagename
@@ -14,7 +14,7 @@ pm creare -description hogehoge -depend OTW * -file DAT:XXXX.GRP -program TXT:HO
 パッケージの生成
 ```
 # ファイル構造
-プログラムとパッケージ情報を分ける
+プログラムとパッケージ情報を分ける場合
 `pkgname.PKGS`に
 
 |名前|値|
