@@ -1,6 +1,6 @@
 # OTYAX Package manager
 名称未定
-* tabag nanasi
+* teabag nanasi
 * teapack tosuke
 * teabucket nanasi
 * Qse citringo
