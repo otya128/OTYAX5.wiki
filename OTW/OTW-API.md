@@ -94,6 +94,9 @@ COMMONは付ける
 |GetBackColor()|ウィンドウのデフォルト背景色を取得|
 |GetWindowMinSize WND OUT W,H|ウィンドウの最小サイズを取得(リサイズ用)|
 |SetWindowMinSize WND,W,H|ウィンドウの最小サイズを設定(リサイズ用)|
+|SetCapture(WND)|WNDに対してマウスキャプチャを開始,MouseMoveイベントが全てWNDに対して送られるようになる。但しマウスをクリックすると解除.返り値は前にキャプチャされたウィンドウ|
+|GetCapture()|現在マウスキャプチャされているウィンドウを取得|
+|ReleaseCapture(WND)|WNDに対してのマウスキャプチャを終了,失敗すると0、成功すると1が返る|
 ### Graphic
 |関数|説明|
 |---|---|
