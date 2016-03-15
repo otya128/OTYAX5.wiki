@@ -303,8 +303,8 @@ OTW5.0-20現在実装途中
 ## ダイアログ
 |関数|説明|
 |---|---|
-|SaveFileDialog(OWNER,TYPE$)|今の所TYPEはTXTまたはDATのみ|
-|OpenFileDialog(OWNER,TYPE$)|今の所TYPEはTXTまたはDATのみ|
+|SaveFileDialog(OWNER,TYPE$,ID)|今の所TYPEはTXTまたはDATのみ|
+|OpenFileDialog(OWNER,TYPE$,ID)|今の所TYPEはTXTまたはDATのみ|
 ## Clipboard
 **不完全実装**
 
