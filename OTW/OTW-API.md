@@ -209,7 +209,8 @@ COMMONは付ける
 |GetVScrollBarControl()|縦スクロールバーコントロールを取得|
 |NewVScrollBar PARENT,SIZ OUT WND,E||
 |SetScrollBarSize WND,SIZ||
-|SetScrollBarPostion WND,POS|->Position|
+|GetScrollBarSize(WND)||
+|SetScrollBarPosition WND,POS||
 ### ListBox
 |関数|説明|
 |---|---|
