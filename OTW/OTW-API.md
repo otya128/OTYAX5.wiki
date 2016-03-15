@@ -273,6 +273,11 @@ COMMONは付ける
 |TextBoxExSetText WND,TXT$||
 |TextBoxGetText  WND OUT TXT$||
 |SetTextBoxExPRGMode WND,FLG||
+|TextBoxExSetSelectedText WND,TXT$||
+|TextBoxExGetSelectedText WND OUT TXT$||
+|TextBoxExCopy WND||
+|TextBoxExCut WND||
+|TextBoxExPaste WND||
 ### RICHTEXTEDITOR
 OTW5.0-20現在実装途中
 
