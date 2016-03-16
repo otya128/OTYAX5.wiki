@@ -28,13 +28,13 @@ COMMONは付ける
 |SetControlNotifHandler(CTL,HANDLER$)|=SetControlNotificationHandler|||
 |SetControlKeyHandler(CTL,HANDLER$)|キーが押されたとき|BUTTON()から特殊キーを覗いた値||
 |SetControlChFocusHandler(CTL,HANDLER$)|フォーカスが変わった時|フォーカスが移ったらTRUE||
-|SetControlButtonHandler(CTL,HANDLER$)||||
-|SetControlCreateHandler(CTL,HANDLER$)||||
-|SetControlStrNotifHandler(CTL,HANDLER$)||||
-|SetControlDeleteHandler(CTL,HANDLER$)||||
-|SetControlLDoubleClickHandler(CTL,HANDLER$)||||
-|SetControlMouseLeaveHandler(CTL,HANDLER$)||||
-|SetControlResizeHandler(CTL,HANDLER$)||||
+|SetControlButtonHandler(CTL,HANDLER$)|ボタンが押されたとき|||
+|SetControlCreateHandler(CTL,HANDLER$)|ウィンドウが作られたとき|||
+|SetControlStrNotifHandler(CTL,HANDLER$)|文字列の通知(FileDialog等)|||
+|SetControlDeleteHandler(CTL,HANDLER$)|ウィンドウが削除されたとき|||
+|SetControlLDoubleClickHandler(CTL,HANDLER$)|左ダブルクリックをされたとき|||
+|SetControlMouseLeaveHandler(CTL,HANDLER$)|マウスが離れた時|||
+|SetControlResizeHandler(CTL,HANDLER$)|ウィンドウがリサイズされたとき||WH|
 ### マウスの状態
 ```
    10
