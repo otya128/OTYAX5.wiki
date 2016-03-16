@@ -4,6 +4,10 @@
 ```
  PAINTで遊んだまま未修正
  MoveWindowで間違えてOTW_DrawMapを二度呼んでいる
+ TextBoxExで選択コピー貼り付け実装
+ ClipBook Viewer追加
+ LauncherでListBoxを使用し、リサイズにも対応
+ ListBoxがリサイズに対応
 ```
 修正
 
