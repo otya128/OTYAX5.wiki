@@ -216,6 +216,7 @@ COMMONは付ける
 |---|---|
 |GetListBoxControl()|リストボックスのコントロールを取得|
 |AddListBoxItem WND,ITEM$|リストボックスにITEM$を追加|
+|AddArrayListBoxItem WND,ITEM$|リストボックスに配列ITEM$を追加|
 |ListBoxChItem()|選択アイテムが変化すると親ウィンドウにNotif(A1=WND,A2=ListBoxChItem)を送る|
 |GetListBoxSelectedText$(WND)|リストボックスで選択されているアイテム名を取得|
 |SetChItemListBoxNotif WND,F|選択アイテムが変化すると親ウィンドウにNotif(A1=WND,A2=ListBoxChItem)を送るかどうか|
