@@ -207,10 +207,10 @@ COMMONは付ける
 |関数|説明|
 |---|---|
 |GetVScrollBarControl()|縦スクロールバーコントロールを取得|
-|NewVScrollBar PARENT,SIZ OUT WND,E||
-|SetScrollBarSize WND,SIZ||
-|GetScrollBarSize(WND)||
-|SetScrollBarPosition WND,POS||
+|NewVScrollBar PARENT,SIZ OUT WND,E|縦スクロールバーをPARENTに長さSIZで作成|
+|SetScrollBarSize WND,SIZ|縦スクロールバーのサイズを設定|
+|GetScrollBarSize(WND)|縦スクロールバーのサイズを取得|
+|SetScrollBarPosition WND,POS|縦スクロールバーの位置を設定|
 ### ListBox
 |関数|説明|
 |---|---|
@@ -232,13 +232,13 @@ COMMONは付ける
 ## Menu
 |関数|説明|
 |---|---|
-|NewMenu OUT MENU,E||
+|NewMenu OUT MENU,E|MENUを作成|
 |SetMenuBar WND,MENU|未実装|
 |ShowMenu MENU,WND|未実装,引数の順番が定まっていない|
-|GetWindowMenu(WND)||
-|AddMenuItem MENU,STR$,IVAR||
-|AddMenuItemSeparator MENU||
-|CheckMenu(MENU)||
+|GetWindowMenu(WND)|WNDのMENUを取得|
+|AddMenuItem MENU,STR$,IVAR|MENUにSTR$を追加,IVARはWindowNotifEventの時にARG2に指定される|
+|AddMenuItemSeparator MENU|MENUにSeparatorを追加|
+|CheckMenu(MENU)|MENUが存在すればTRUE|
 |NewTopLevelMenuWindow CTL,NAME$,WIDTH,HEIGHT OUT WND,ERR||
 |ShowContextMenu MENU,WND|コンテキストメニューを表示|
 ## Window Group
@@ -251,8 +251,8 @@ COMMONは付ける
 |関数|説明|
 |---|---|
 |NewDialogBox(CTL,NAME$,WIDTH,HEIGHT,OWNER,FLAG)||
-|NewModalDialogBox(CTL,NAME$,WIDTH,HEIGHT,OWNER)||
-|NewModelessDialogBox(CTL,NAME$,WIDTH,HEIGHT,OWNER)||
+|NewModalDialogBox(CTL,NAME$,WIDTH,HEIGHT,OWNER)|モーダルダイアログボックスを作成|
+|NewModelessDialogBox(CTL,NAME$,WIDTH,HEIGHT,OWNER)|モーダレスダイアログボックスを作成|
 ## WindowOP
 ウィンドウに対しての操作を効率化する
 子ウィンドウを一々削除していたら再描画リクエストが一々確認されたりして非常に遅い
@@ -270,15 +270,15 @@ COMMONは付ける
 
 |関数|説明|
 |---|---|
-|GetTextBoxExControl()||
-|TextBoxExSetText WND,TXT$||
-|TextBoxGetText  WND OUT TXT$||
-|SetTextBoxExPRGMode WND,FLG||
-|TextBoxExSetSelectedText WND,TXT$||
-|TextBoxExGetSelectedText WND OUT TXT$||
-|TextBoxExCopy WND||
-|TextBoxExCut WND||
-|TextBoxExPaste WND||
+|GetTextBoxExControl()|TextBoxExControlを取得|
+|TextBoxExSetText WND,TXT$|WNDにTXT$を設定|
+|TextBoxGetText  WND OUT TXT$|WNDのTextを取得|
+|SetTextBoxExPRGMode WND,FLG|FLGがTRUEならばシンタックスハイライトを有効化|
+|TextBoxExSetSelectedText WND,TXT$|現在選択されているTextにTXT$を設定|
+|TextBoxExGetSelectedText WND OUT TXT$|現在選択されているTextを取得|
+|TextBoxExCopy WND|クリップボードにコピー|
+|TextBoxExCut WND|クリップボードに切り取り|
+|TextBoxExPaste WND|クリップボードから貼り付け|
 ### RICHTEXTEDITOR
 OTW5.0-20現在実装途中
 
