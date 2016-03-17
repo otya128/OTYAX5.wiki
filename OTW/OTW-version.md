@@ -1,5 +1,10 @@
-# OTW5.0-22
+# OTW5.0-23
 **未リリース**
+## 変更点
+## TODO
+* [ ] TextBoxExの未実装機能実装
+* [ ] RichTextBoxでとりあえずまともなTextEditorとして機能させたい
+# OTW5.0-22
 ## 変更点
 * OTYFILを作り直した
 * OTYFILのOpen,Delete,Renameを実装
@@ -10,8 +15,6 @@
 ## TODO
 * [X] OTYFILの作り直し
 * [X] ファイル関連付けの実装
-* [ ] TextBoxExの未実装機能実装
-* [ ] RichTextBoxでとりあえずまともなTextEditorとして機能させたい
 
 # OTW5.0-21
 OTW-R5
