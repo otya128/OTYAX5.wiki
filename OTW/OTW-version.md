@@ -5,6 +5,7 @@
 * OTYFILのOpen,Delete,Renameを実装
 * ファイル関連付けの実装
 * ファイルをコピー出来るような実装を一応した
+* EditorSelectorの実装
 
 ## TODO
 * [X] OTYFILの作り直し
