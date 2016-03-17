@@ -3,6 +3,8 @@
 ## TODO
 * OTYFILの作り直し
 * ファイル関連付けの実装
+* TextBoxExの未実装機能実装
+* RichTextBoxでとりあえずまともなTextEditorとして機能させたい
 
 # OTW5.0-21
 OTW-R5
