@@ -324,3 +324,9 @@ OTW5.0-20現在実装途中
 |NewImage WIDTH,HEIGHT OUT IMG,E|画像を作成|
 |CheckImage(IMG)|画像が正常か確認|
 |DeleteImage(IMG)|画像を削除|
+
+## 関連付け
+|関数|説明|
+|---|---|
+|GetAssociatedProgram$(TYP$,EXT$)|TYP$とEXT$に関連付けられたものを取得|
+|AssociateFile(TYP$,EXT$,NAME$)|拡張子をNAME$に関連付けるTYP$にDAT/TXT,EXT$に拡張子(e.g.TXT)成功するとFALSE|
