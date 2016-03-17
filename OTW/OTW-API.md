@@ -317,7 +317,7 @@ OTW5.0-20現在実装途中
 |ClipboardGetText$()|クリップボードに格納された文字列を取得(無ければ空文字)|
 |ClipboardSetText V$|クリップボードに文字列を格納|
 |ClipboardContaisFile()|クリップボードにファイルが格納されているか|
-|ClipboardGetFile$ OUT ISCUT,PATH$)|クリップボードに格納されたファイルを取得(無ければ空文字)ISCUTがTRUEならば切り取り|
+|ClipboardGetFile OUT ISCUT,PATH$)|クリップボードに格納されたファイルを取得(無ければ空文字)ISCUTがTRUEならば切り取り|
 |ClipboardSetFile ISCUT,PATH$|クリップボードにファイルを格納、ISCUTがTRUEならば切り取り|
 ## Image
 **不完全実装**
