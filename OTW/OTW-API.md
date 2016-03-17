@@ -211,6 +211,7 @@ COMMONは付ける
 |SetScrollBarSize WND,SIZ|縦スクロールバーのサイズを設定|
 |GetScrollBarSize(WND)|縦スクロールバーのサイズを取得|
 |SetScrollBarPosition WND,POS|縦スクロールバーの位置を設定|
+|GetScrollBarPosition(WND)|縦スクロールバーの位置を取得|
 ### ListBox
 |関数|説明|
 |---|---|
