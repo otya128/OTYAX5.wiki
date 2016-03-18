@@ -333,3 +333,11 @@ OTW5.0-20現在実装途中
 |---|---|
 |GetAssociatedProgram$(TYP$,EXT$)|TYP$とEXT$に関連付けられたものを取得|
 |AssociateFile(TYP$,EXT$,NAME$)|拡張子をNAME$に関連付けるTYP$にDAT/TXT,EXT$に拡張子(e.g.TXT)成功するとFALSE|
+
+## 直接描画
+多分つくる
+
+|関数|説明|
+|---|---|
+|GBeginDirect(WND)|直接描画を可能にする(GPSETなどが使える)|
+|GEndDirect(WND,X,Y,W,H)|直接描画を終了し、GBeginWindow(WND)をしてX,Y,W,Hに対し転送|
