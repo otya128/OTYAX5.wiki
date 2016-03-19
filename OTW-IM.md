@@ -8,8 +8,25 @@
 |NewIM KEYHANDLER$ OUT IM,ERR|IMを作成|
 |SendIMKey IM,KEY$|KEY$を送信|
 ## KeyHandler
-DEF handler IM,KEY
-
+`DEF handler IM,KEY`
 KEYを受け取る
 
-SendIMKey
+## Sample
+
+```BAS
+DEF TESTIM_KEY IM,KEY
+ SendIMKey IM,CHR$(KEY)
+END
+DEF I_TESTIM
+ VAR IM,ERR
+ NewIM "TESTIM_KEY" OUT IM,ERR
+ IF ERR THEN
+  ExitProcess 1
+  RETURN
+ ENDIF
+END
+DEF L_TESTIM
+END
+```
+
+キーを受け取って返すだけのIM
