@@ -12,6 +12,7 @@
 |---|---|
 |NewIM KEYHANDLER$ OUT IM,ERR|IMを作成|
 |SendIMKey IM,KEY$|KEY$を送信|
+|SetControlIMHandler(CTL,HANDLER$)||
 |IMSetCursor WND,X,Y|カーソル位置を設定(コンポジションウィンドウの位置)|
 ## KeyHandler
 `DEF handler IM,KEY`
