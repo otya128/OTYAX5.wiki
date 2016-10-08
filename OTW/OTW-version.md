@@ -1,3 +1,14 @@
+# OTW5.0-26
+## 変更点
+* IM APIを実装
+* CheckIM(IM)
+* SetIMKeyHandler(IM,FUNC$)
+* SetIMDeleteHandler(IM,FUNC$)
+* DeleteIM(IM)
+* NewIM OUT IM,ERR
+* ProcessIM(IM)
+* SendIMText(IM,TEXT$)
+
 # OTW5.0-25
 ## 変更点
 * OTYMINEを作成
