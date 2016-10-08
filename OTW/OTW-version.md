@@ -1,6 +1,40 @@
-# OTW5.0-23
-**未リリース**
+# OTW5.0-25
 ## 変更点
+* OTYMINEを作成
+* メニューを作りアイテムを何も加えないとおかしくなる問題を修正
+* MessageBox APIを実装
+* MessageBoxOK()
+* CalcTextSize TEXT$ OUT W,H
+* MessageBoxNotifID()
+* MessageBoxNotifOK()
+* MessageBoxNotifCancel()
+* MessageBox(WND,TITLE$,TEXT$,FLAG)
+* CREATEOTWのインデント修正
+* PRUNでプログラムの一時中断機能を試験実装
+* OTYMINEを追加
+
+# OTW5.0-24
+## 変更点
+* ウィンドウを画面の下に移動させると描画がおかしくなる問題を修正?
+
+# OTW5.0-23
+## 変更点
+* GBeginDirect(WND)
+* GEndDirect(WND,X1,Y1,X2,Y2,X3,Y3,MODE)
+* GCopyDirect(WND,X1,Y1,X2,Y2,X3,Y3,MODE)
+* SetControlFrameHandlerを追加
+* IM APIの初期化を実装
+* Image APIをOTYAXの新API AllocSBArrayをベースに変更
+* LoadGRPImage FIL$ OUT IMG,Eを実装
+* 必要な部分だけ再描画できるように
+* RepaintFrameWindow(WND)
+* RepaintWindowWithARect(WND,AX,AY,AX2,AY2)
+* ファンクションキー1番でキーボードの無効有効を切り替えられるように
+* TextBoxExでウィンドウが削除されたときにメモリを開放するように
+* OTYFILでキーを入力したときにその文字が先頭にあるファイルにカーソルが移動するように
+* PRUNの状態保存の方式を省メモリな実装に
+* IMGVIEWが実装途中
+
 ## TODO
 * [ ] TextBoxExの未実装機能実装
 * [ ] RichTextBoxでとりあえずまともなTextEditorとして機能させたい
