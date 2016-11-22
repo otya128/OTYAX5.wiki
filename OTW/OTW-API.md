@@ -20,7 +20,7 @@ COMMONは付ける
 
 |関数|説明|引数1|引数2|
 |---|---|---|---|
-|SetControlPainter(CTL,HANDLER$)|コントロールの描画イベントを処理する関数の登録|無|無|
+|SetControlPainter(CTL,HANDLER$)|コントロールの描画イベントを処理する関数の登録|描画範囲XY|描画範囲WH(XY=0&&WH=0のとき全体)|
 |SetControlLMouseUpHandler(CTL,HANDLER$)|左クリック(ボタンから離されたとき)のイベントを処理する関数の登録|X|Y|
 |SetControlLMouseDownHandler(CTL,HANDLER$)|左クリック(ボタンが押されたとき)のイベントを処理する関数の登録|X|Y|
 |SetControlMouseMoveHandler(CTL,HANDLER$)|マウスが移動したときのイベントを処理する関数の登録|XY|マウスの状態|
@@ -35,6 +35,8 @@ COMMONは付ける
 |SetControlLDoubleClickHandler(CTL,HANDLER$)|左ダブルクリックをされたとき|||
 |SetControlMouseLeaveHandler(CTL,HANDLER$)|マウスが離れた時|||
 |SetControlResizeHandler(CTL,HANDLER$)|ウィンドウがリサイズされたとき||WH|
+|SetControlFrameHandler(CTL,HANDLER$)|ウィンドウフレーム周りのなんか|||
+
 ### マウスの状態
 ```
    10
