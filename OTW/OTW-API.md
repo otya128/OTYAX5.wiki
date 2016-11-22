@@ -73,6 +73,7 @@ COMMONは付ける
 |MoveResizeWindow(WND,W,H)|ウィンドウを移動してリサイズ|
 |SendWindowEvent(WND,TYPE,A1,A2)|ウィンドウへイベントを送信|
 |RepaintWindow(WND)|ウィンドウへ再描画イベントを送信|
+|RepaintFrameWindow(WND)|ウィンドウのフレーム部分への再描画イベントを送信|
 |CallBaseControlHandler(WND,CTL,TYPE,A1,A2)|(イベントのハンドラーで)親ハンドラを呼び出し|
 |PeekWindowEvent(WND)->OUT CTL,TYPE,A1,A2|ウィンドウのイベントキューの先頭を削除せずに帰す|
 |UpdateWindow(WND)|ウィンドウのイベントを処理|
