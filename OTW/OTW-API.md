@@ -307,6 +307,11 @@ OTW5.0-20現在実装途中
 |---|---|
 |SaveFileDialog(OWNER,TYPE$,ID)|今の所TYPEはTXTまたはDATのみ|
 |OpenFileDialog(OWNER,TYPE$,ID)|今の所TYPEはTXTまたはDATのみ|
+|MessageBox(WND,TITLE$,TEXT$,FLAG)|メッセージボックスを作成|
+|MessageBoxOK()|OKボタンのフラグ|
+|MessageBoxNotifOK()|OKボタンが押されたときにWNDへ送信される|
+|MessageBoxNotifCancel()|キャンセルされたときにWNDへ送信される|
+|MessageBoxNotifID()|MessageBoxが閉じられたときにWNDへ送信されるNotifID|
 ## Clipboard
 **不完全実装**
 
