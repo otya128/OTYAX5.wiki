@@ -349,3 +349,9 @@ OTW5.0-20現在実装途中
 |---|---|
 |GBeginDirect(WND)|直接描画を可能にする(GPSETなどが使える)|
 |GEndDirect(WND,X,Y,W,H)|直接描画を終了し、GBeginWindow(WND)をしてX,Y,W,Hに対し転送|
+
+## フォント
+
+# CalcTextSize
+`CalcTextSize TEXT$ OUT W,H`
+テキストのフォントサイズを計算
