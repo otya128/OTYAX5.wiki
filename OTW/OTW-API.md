@@ -356,3 +356,6 @@ OTW5.0-20現在実装途中
 ### CalcTextSize
 `CalcTextSize TEXT$ OUT W,H`
 デフォルトフォントでのテキストのサイズを計算
+
+## IM
+[こちらを参照](https://github.com/otya128/OTYAX5/wiki/OTW-IM)
