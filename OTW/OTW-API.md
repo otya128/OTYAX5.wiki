@@ -351,7 +351,8 @@ OTW5.0-20現在実装途中
 |GEndDirect(WND,X,Y,W,H)|直接描画を終了し、GBeginWindow(WND)をしてX,Y,W,Hに対し転送|
 
 ## フォント
+フォント周りのAPI
 
-# CalcTextSize
+### CalcTextSize
 `CalcTextSize TEXT$ OUT W,H`
-テキストのフォントサイズを計算
+デフォルトフォントでのテキストのサイズを計算
