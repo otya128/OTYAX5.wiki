@@ -8,12 +8,18 @@
 
 ## API
 
+とりあえず実装された
+
 |Function|Description|
 |---|---|
-|NewIM KEYHANDLER$ OUT IM,ERR|IMを作成|
-|SendIMKey IM,KEY$|KEY$を送信|
-|SetControlIMHandler(CTL,HANDLER$)||
-|IMSetCursor WND,X,Y|カーソル位置を設定(コンポジションウィンドウの位置)|
+|IMSetCursor WND,X,Y|カーソル位置を設定(コンポジションウィンドウの位置)未実装|
+|CheckIM(IM)|IMが正常かどうか|
+|SetIMKeyHandler(IM,FUNC$)|キーハンドラを設定|
+|SetIMDeleteHandler(IM,FUNC$)|削除ハンドラを設定|
+|DeleteIM(IM)|IMを削除|
+|NewIM OUT IM,ERR|IMを作成|
+|ProcessIM(IM)|IMのイベントを処理|
+|SendIMText(IM,TEXT$)|IMに文字列を送信|
 ## KeyHandler
 `DEF handler IM,KEY`
 KEYを受け取る
