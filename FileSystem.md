@@ -5,7 +5,7 @@ NAME$に紐づけてファイルシステムを作成する
 
 ## SetFileListHandler(FS,FUNC$)
 ### 関数の書式
->  DEF FUNC PATH$,FILELIST$[]
+>  DEF FUNC FS,PATH$,FILELIST$[]
 
 ファイル一覧が取得される際に呼ばれる
 FILELIST$[]にファイルをPUSHする
@@ -14,7 +14,7 @@ FSが不正な時FS_ERROR_INVALIDFS
 FUNC$が不正な時FS_ERROR_INVALIDFUNC
 ## SetOpenFileHandler(FS,FUNC$)
 ### 書式
-> DEF FUNC PATH$,OPTION$ OUT FILE,ERR
+> DEF FUNC FS,PATH$,OPTION$ OUT FILE,ERR
 
 PATH$のファイルが開かれる際に呼ばれる
 FILEにファイルERRにエラーを格納する
