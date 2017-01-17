@@ -5,7 +5,7 @@ NAME$に紐づけてファイルシステムを作成する
 
 ## SetFileListHandler(FS,FUNC$)
 ### 関数の書式
->  DEF FUNC FS,PATH$,FILELIST$[]
+>  DEF FUNC FS,PATH$,FILELIST$[] OUT ERR
 
 ファイル一覧が取得される際に呼ばれる
 FILELIST$[]にファイルをPUSHする
