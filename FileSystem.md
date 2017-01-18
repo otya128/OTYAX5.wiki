@@ -5,7 +5,7 @@ NAME$に紐づけてファイルシステムを作成する
 
 ## SetFileListHandler(FS,FUNC$)
 ### 関数の書式
->  DEF FUNC FS,PATH$,FILELIST$[] OUT ERR
+>  DEF FUNC FS,DATA$,PATH$,FILELIST$[] OUT ERR
 
 ファイル一覧が取得される際に呼ばれる
 FILELIST$[]にファイルをPUSHする
@@ -14,13 +14,22 @@ FSが不正な時FS_ERROR_INVALIDFS
 FUNC$が不正な時FS_ERROR_INVALIDFUNC
 ## SetOpenFileHandler(FS,FUNC$)
 ### 書式
-> DEF FUNC FS,PATH$,OPTION$ OUT FILE,ERR
+> DEF FUNC FS,DATA$,PATH$,OPTION$ OUT FILE,ERR
 
 PATH$のファイルが開かれる際に呼ばれる
 FILEにファイルERRにエラーを格納する
 ## 戻り値
 FSが不正な時FS_ERROR_INVALIDFS
 FUNC$が不正な時FS_ERROR_INVALIDFUNC
+## SetFileSystemMountHandler(FS,FUNC$)
+Mountされる際に呼ばれる
+### 書式
+> DEF FUNC FS,DATA$,PATH$,MOUNTFS$,MOUNTDATA$ OUT ERR
+未設定時のデフォルト挙動はERRにFS_ERROR_NOTSUPPORTEDを設定する
+## 戻り値
+FSが不正な時FS_ERROR_INVALIDFS
+FUNC$が不正な時FS_ERROR_INVALIDFUNC
+
 ## Mount(PATH$,FILESYSTEM$,DATA$)
 FILESYSTEM$をPATH$にマウント
 ## 戻り値
