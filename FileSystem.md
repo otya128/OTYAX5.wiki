@@ -12,7 +12,7 @@ FILELIST$[]にファイルをPUSHする
 ## 戻り値
 FSが不正な時FS_ERROR_INVALIDFS
 FUNC$が不正な時FS_ERROR_INVALIDFUNC
-## SetOpenFileHandler(FS,FUNC$)
+## SetFileSystemOpenFileHandler(FS,FUNC$)
 ### 書式
 > DEF FUNC FS,DATA$,PATH$,OPTION$ OUT FILE,ERR
 
