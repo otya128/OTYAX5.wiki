@@ -6,7 +6,7 @@ NAME$に紐づけてファイルシステムを作成する
 ## FindFileSystem(NAME$)
 NAME$からFileSystemを検索
 
-## SetFileListHandler(FS,FUNC$)
+## FSSetFileListHandler(FS,FUNC$)
 ### 関数の書式
 >  DEF FUNC FS,DATA$,PATH$,FILELIST$[] OUT ERR
 
@@ -15,7 +15,7 @@ FILELIST$[]にファイルをPUSHする
 ## 戻り値
 FSが不正な時FS_ERROR_INVALIDFS
 FUNC$が不正な時FS_ERROR_INVALIDFUNC
-## SetFileSystemOpenFileHandler(FS,FUNC$)
+## FSSetOpenFileHandler(FS,FUNC$)
 ### 書式
 > DEF FUNC FS,DATA$,PATH$,OPTION$ OUT FILE,ERR
 
@@ -24,7 +24,7 @@ FILEにファイルERRにエラーを格納する
 ## 戻り値
 FSが不正な時FS_ERROR_INVALIDFS
 FUNC$が不正な時FS_ERROR_INVALIDFUNC
-## SetFileSystemMountHandler(FS,FUNC$)
+## FSSetMountHandler(FS,FUNC$)
 Mountされる際に呼ばれる
 ### 書式
 > DEF FUNC FS,DATA$,PATH$,MOUNTFS$,MOUNTDATA$ OUT ERR
@@ -34,12 +34,17 @@ Mountされる際に呼ばれる
 FSが不正な時FS_ERROR_INVALIDFS
 FUNC$が不正な時FS_ERROR_INVALIDFUNC
 
-## SetGetFileSystemHandler(FS,FUNC$)
+## FSSetGetFileSystemHandler(FS,FUNC$)
 ### 書式
 > DEF FUNC FS,DATA$,PATH$ OUT OUTFS.ERR
 
 未設定時の挙動はPATH$が存在すればERRを0にし、しなければERRに値を設定する  
 OUTFSをFSにする
+
+## FSSetNewDirHandler(FS,FUNC$)
+1階層のみのディレクトリ作成のハンドラを設定
+### 書式
+> DEF FUNC FS,DATA$,PATH$ OUT ERR
 
 ## Mount(PATH$,FILESYSTEM$,DATA$)
 FILESYSTEM$をPATH$にマウント
