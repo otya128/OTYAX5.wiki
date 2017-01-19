@@ -4,7 +4,8 @@ NAME$に紐づけてファイルシステムを作成する
 メモリ不足の際FS_ERROR_OUTOFMEM
 
 ## FindFileSystem(NAME$)
-NAME$からFileSystemを検索
+NAME$からFileSystemを検索  
+存在しない場合はCALL "FS_INIT_"+NAME$する
 
 ## FSSetFileListHandler(FS,FUNC$)
 ### 関数の書式
