@@ -37,13 +37,24 @@ FUNC$が不正な時FS_ERROR_INVALIDFUNC
 
 ## FSSetGetFileSystemHandler(FS,FUNC$)
 ### 書式
-> DEF FUNC FS,DATA$,PATH$ OUT OUTFS.ERR
+> DEF FUNC FS,DATA$,PATH$ OUT OUTFS,OUTDATA$,OUTPATH$,ERR
 
 未設定時の挙動はPATH$が存在すればERRを0にし、しなければERRに値を設定する  
-OUTFSをFSにする
+OUTFSをFSにしてOUTDATA$をDATA$にしてOUTPATH$をPATH$にする
+
 
 ## FSSetNewDirHandler(FS,FUNC$)
 1階層のみのディレクトリ作成のハンドラを設定
+### 書式
+> DEF FUNC FS,DATA$,PATH$ OUT ERR
+
+## FSSetDeleteDirHandler(FS,FUNC$)
+1階層のみのディレクトリ削除のハンドラを設定
+### 書式
+> DEF FUNC FS,DATA$,PATH$ OUT ERR
+
+## FSSetDeleteFileHandler(FS,FUNC$)
+ファイル削除のハンドラを設定
 ### 書式
 > DEF FUNC FS,DATA$,PATH$ OUT ERR
 
