@@ -8,6 +8,7 @@
 * NewIM OUT IM,ERR
 * ProcessIM(IM)
 * SendIMText(IM,TEXT$)
+* ClearListBox WND
 
 # OTW5.0-25
 ## 変更点
