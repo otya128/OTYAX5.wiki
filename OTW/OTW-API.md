@@ -224,6 +224,7 @@ COMMONは付ける
 |ListBoxChItem()|選択アイテムが変化すると親ウィンドウにNotif(A1=WND,A2=ListBoxChItem)を送る|
 |GetListBoxSelectedText$(WND)|リストボックスで選択されているアイテム名を取得|
 |SetChItemListBoxNotif WND,F|選択アイテムが変化すると親ウィンドウにNotif(A1=WND,A2=ListBoxChItem)を送るかどうか|
+|ClearListBox WND|リストボックスの項目を初期化|
 ### NumUpDown
 ||
 |---|
