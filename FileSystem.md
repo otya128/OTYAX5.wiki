@@ -1,3 +1,11 @@
+デフォルトでは"OFS"(階層型ファイルシステム),"SBFS"(プチコンのファイルシステム)が存在し、OFSがルートファイルシステムとなっている。  
+mountコマンドを利用してマウントすることができる
+```
+mount filesystem [data] path
+```
+`mount SBFS /SB`とすると/SBにプチコンのファイルシステムをマウントできる  
+`mount SBFS TXT: /TXT`とすると/TXTにTXTファイルのみをマウントできる  
+# API
 ## NewFileSystem NAME$ OUT FS,ERR
 NAME$に紐づけてファイルシステムを作成する
 既にNAME$がある場合FS_ERROR_DUPFS
@@ -75,3 +83,4 @@ FS_ERROR_NOTFOUND FS_ERROR_NOTSUPPORTED FS_ERROR_ACCESS FS_ERROR_NOSPACE FS_ERRO
 ## FS_ERROR_DUPFS
 ## FS_ERROR_OUTOFMEM
 ## FS_ERROR_INVALIDFUNC
+
