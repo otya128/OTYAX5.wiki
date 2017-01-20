@@ -3,7 +3,6 @@ mountコマンドを利用してマウントすることができる
 ```
 mount filesystem [data] path
 ```
-`mount SBFS /SB`とすると/SBにプチコンのファイルシステムをマウントできる  
 `mount SBFS TXT: /TXT`とすると/TXTにTXTファイルのみをマウントできる  
 # API
 ## NewFileSystem NAME$ OUT FS,ERR
@@ -50,21 +49,20 @@ FUNC$が不正な時FS_ERROR_INVALIDFUNC
 未設定時の挙動はPATH$が存在すればERRを0にし、しなければERRに値を設定する  
 OUTFSをFSにしてOUTDATA$をDATA$にしてOUTPATH$をPATH$にする
 
-
 ## FSSetNewDirHandler(FS,FUNC$)
 1階層のみのディレクトリ作成のハンドラを設定
 ### 書式
 > DEF FUNC FS,DATA$,PATH$ OUT ERR
 
-## FSSetDeleteDirHandler(FS,FUNC$)
-1階層のみのディレクトリ削除のハンドラを設定
-### 書式
-> DEF FUNC FS,DATA$,PATH$ OUT ERR
-
-## FSSetDeleteFileHandler(FS,FUNC$)
+## FSSetDeleteHandler(FS,FUNC$)
 ファイル削除のハンドラを設定
 ### 書式
 > DEF FUNC FS,DATA$,PATH$ OUT ERR
+
+## FSSetRenameHandler(FS,FUNC$)
+名前変更ハンドラを設定
+### 書式
+> DEF FUNC FS,DATA$,PATH$,NEWNAME$ OUT ERR
 
 ## Mount(PATH$,FILESYSTEM$,DATA$)
 FILESYSTEM$をPATH$にマウント
