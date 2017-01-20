@@ -1,0 +1,68 @@
+## GetCurrentDir$ OUT DIR$
+カレントディレクトリを取得
+## SetCurrentDir DIR$ OUT ERR
+カレントディレクトリを設定
+## FileOpen NAME$ OUT FILE,ERR
+ファイルを開く
+## FileWrite FILE,DAT$ OUT ERR
+ファイルにDAT$を書き込む
+## FileRead FILE,LEN OUT DAT$,ERR
+ファイルからLEN文字分読み込む
+## FileClose FILE OUT ERR
+ファイルを閉じる
+## IsFileEOF(FILE)
+ファイルがEOFか確認
+## DupFile(FILE)
+ファイルを複製
+## CheckFile(FILE)
+ファイルが正常ならTRUE
+## FileSeekCur FILE,LEN OUT ERR
+ファイルを現在位置を基準にシークする
+## GetFilePos FILE OUT POS,ERR
+ファイルの現在位置を取得
+## PrintConsole STR$
+標準出力に出力
+## PrintConsoleln STR$
+標準出力に改行コードを加えて出力
+## InkeyConsole$(LEN)
+標準入力からLEN文字読み込む
+
+# ファイルストリーム作成API
+## AllocFile OUT FILE,ERR
+ファイルを割り当て
+## SetWriter FILE,FUNC$ OUT ERR
+ファイルに書き込む際に実行される関数を設定
+### 書式
+> DEF WRITER 
+
+## SetFileData FILE,DAT
+ファイルの内部データを設定
+## GetFileData(FILE)
+ファイルの内部データを取得
+エラーの時-1
+## SetFileDataStr FILE,DAT$
+ファイルの内部文字列を設定
+## GetFileDataStr$(FILE)
+ファイルの内部文字列を取得
+エラーの時空文字
+## SetFileName FILE,DAT$
+ファイル名を設定
+## GetFileName$(FILE)
+ファイル名を取得  
+エラーの時空文字
+## SetFileEOF FILE,EOF
+ファイルのEOFフラグを設定
+## SetReader FILE,FUNC$ OUT ERR
+ファイルから読み込む際に呼ばれる関数の設定
+### 書式
+> DEF READER
+
+## SetReadln FILE,FUNC$ OUT ERR
+ファイルから1行読み込む際に呼ばれる関数を設定
+### 書式
+> DEF READLN
+
+## SetClose FILE,FUNC$ OUT ERR
+ファイルが閉じられる際に呼ばれる関数を設定
+### 書式
+> DEF CLOSE
