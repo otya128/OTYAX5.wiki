@@ -1,7 +1,28 @@
+# OTYAX5 File API
+## LoadFile PATH$ OUT RESULT$,ERR
+PATH$のファイルを開き全文読み込んだものがRESULT$に入る
+## SaveFile PATH$,T$ OUT ERR
+PATH$のファイルを開きT$を書き込む
+## RenameFile PATH$,NEW$ OUT ERR
+PATH$のファイルの名前をNEW$にする
 ## GetCurrentDir$ OUT DIR$
 カレントディレクトリを取得
 ## SetCurrentDir DIR$ OUT ERR
 カレントディレクトリを設定
+## CombinePath$(BASE$,PATH$)
+BASE$とPATH$を結合する
+## GetAbsolutePath$(PATH$)
+PATH$をカレントディレクトリと結合する
+## GetAbsoluteDir$(PATH$)
+GetAbsolutePath$(PATH$)をして必ず最後に/を付ける
+## GetFiles DIR$ OUT ARY$,ERR
+DIR$のファイル一覧を取得(FILES互換)
+## NewDir DIR$ OUT ERR
+DIR$を作成(一階層のみ)
+## Mount DIR$,FS$,DATA$ OUT ERR
+DIR$にファイルシステムをマウントする
+## DeleteFile PATH$ OUT ERR
+PATH$を削除する
 ## FileOpen NAME$ OUT FILE,ERR
 ファイルを開く
 ## FileWrite FILE,DAT$ OUT ERR
@@ -33,7 +54,7 @@
 ## SetWriter FILE,FUNC$ OUT ERR
 ファイルに書き込む際に実行される関数を設定
 ### 書式
-> DEF WRITER 
+> DEF WRITER FILE,DAT$ OUT ERR
 
 ## SetFileData FILE,DAT
 ファイルの内部データを設定
@@ -55,14 +76,14 @@
 ## SetReader FILE,FUNC$ OUT ERR
 ファイルから読み込む際に呼ばれる関数の設定
 ### 書式
-> DEF READER
+> DEF READER FILE,LEN OUT DAT$,ERR
 
 ## SetReadln FILE,FUNC$ OUT ERR
 ファイルから1行読み込む際に呼ばれる関数を設定
 ### 書式
-> DEF READLN
+> DEF READLN FILE OUT DAT$,ERR
 
 ## SetClose FILE,FUNC$ OUT ERR
 ファイルが閉じられる際に呼ばれる関数を設定
 ### 書式
-> DEF CLOSE
+> DEF CLOSE FILE
