@@ -4,6 +4,14 @@ mountコマンドを利用してマウントすることができる
 mount filesystem [data] path
 ```
 `mount SBFS TXT: /TXT`とすると/TXTにTXTファイルのみをマウントできる  
+初期状態では
+* /
+ * /TXT
+ * /DAT
+ * /home
+   * /user
+
+となっている予定
 # API
 ## NewFileSystem NAME$ OUT FS,ERR
 NAME$に紐づけてファイルシステムを作成する
