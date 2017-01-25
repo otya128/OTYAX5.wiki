@@ -9,6 +9,11 @@
 * ProcessIM(IM)
 * SendIMText(IM,TEXT$)
 * ClearListBox WND
+* GetSelectionColor()
+* GetSelectionTextColor()
+* OTWTERMを追加
+* TSKBARを改善
+* ODE(O Desktop Environment)を追加
 
 # OTW5.0-25
 ## 変更点
