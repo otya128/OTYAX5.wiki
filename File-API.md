@@ -34,6 +34,8 @@ PATH$のファイル名をNAME$に変更する
 |"*"|TXT|
 |"/"|ディレクトリ|
 
+## GetHomeDir$()
+現在のホームディレクトリを取得
 ## FileOpen NAME$ OUT FILE,ERR
 ファイルを開く
 ## FileWrite FILE,DAT$ OUT ERR
