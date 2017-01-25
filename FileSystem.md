@@ -72,6 +72,11 @@ OUTFSをFSにしてOUTDATA$をDATA$にしてOUTPATH$をPATH$にする
 ### 書式
 > DEF FUNC FS,DATA$,PATH$,NEWNAME$ OUT ERR
 
+## FSSetGetTypeHandler(FS,FUNC$)
+ファイルタイプ取得ハンドラを設定  
+### 書式
+> DEF FUNC FS,DATA$,PATH$ OUT TYPE$,ERR
+
 ## Mount(PATH$,FILESYSTEM$,DATA$)
 FILESYSTEM$をPATH$にマウント
 ## 戻り値
