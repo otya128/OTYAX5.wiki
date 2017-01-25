@@ -13,7 +13,12 @@
 * GetSelectionTextColor()
 * OTWTERMを追加
 * TSKBARを改善
+* ファイラとファイルダイアログが多階層ファイルシステムに対応
 * ODE(O Desktop Environment)を追加
+* ExecFile(FILE$)
+* AssociateFile(TYP$,EXT$,NAME$)のTYP$引数が"TXT"/"DAT"ではなく" ","*","/"を受け取るようになった
+* GetAssociateProgram$(TYP$,EXT$)のTYP$引数が"TXT"/"DAT"ではなく" ","*","/"を受け取るようになった
+* ファイラでコマンドラインからディレクトリを指定できるようになった
 
 # OTW5.0-25
 ## 変更点
