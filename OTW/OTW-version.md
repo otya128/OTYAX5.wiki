@@ -19,6 +19,7 @@
 * AssociateFile(TYP$,EXT$,NAME$)のTYP$引数が"TXT"/"DAT"ではなく" ","*","/"を受け取るようになった
 * GetAssociateProgram$(TYP$,EXT$)のTYP$引数が"TXT"/"DAT"ではなく" ","*","/"を受け取るようになった
 * ファイラでコマンドラインからディレクトリを指定できるようになった
+* MoveResizeWindowで正常に再描画できていなかった問題を修正
 
 # OTW5.0-25
 ## 変更点
