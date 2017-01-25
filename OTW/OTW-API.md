@@ -343,11 +343,10 @@ OTW5.0-20現在実装途中
 |関数|説明|
 |---|---|
 |GetAssociatedProgram$(TYP$,EXT$)|TYP$とEXT$に関連付けられたものを取得|
-|AssociateFile(TYP$,EXT$,NAME$)|拡張子をNAME$に関連付けるTYP$にDAT/TXT,EXT$に拡張子(e.g.TXT)成功するとFALSE|
+|AssociateFile(TYP$,EXT$,NAME$)|拡張子をNAME$に関連付けるTYP$に" "/"*"/"/",EXT$に拡張子(e.g.TXT)成功するとFALSE|
+|ExecFile(PATH$)|PATH$に関連付けられたプログラムをPATH$を引数に設定して起動|
 
 ## 直接描画
-多分つくる
-
 |関数|説明|
 |---|---|
 |GBeginDirect(WND)|直接描画を可能にする(GPSETなどが使える)|
