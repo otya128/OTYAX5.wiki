@@ -1,5 +1,6 @@
 Welcome to the OTYAX5 wiki!
 ## OTYAX5
+[[Console API]]  
 [[File API]]  
 [[FileSystem]]  
 [[Misc]]  
