@@ -23,6 +23,17 @@ DIR$を作成(一階層のみ)
 DIR$にファイルシステムをマウントする
 ## DeleteFile PATH$ OUT ERR
 PATH$を削除する
+## RenameFile PATH$,NAME$ OUT ERR
+PATH$のファイル名をNAME$に変更する
+## GetFileType PATH$ OUT TYPE$,ERR
+ファイルタイプを取得する
+
+|TYPE$|種類|
+|---|---|
+|" "|DAT|
+|"*"|TXT|
+|"/"|ディレクトリ|
+
 ## FileOpen NAME$ OUT FILE,ERR
 ファイルを開く
 ## FileWrite FILE,DAT$ OUT ERR
