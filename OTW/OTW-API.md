@@ -95,6 +95,8 @@ COMMONは付ける
 |SetWindowBackColor WND,RGB|ウィンドウの背景色を設定|
 |SetWindowBackColor(WND)|ウィンドウの背景色を取得|
 |GetBackColor()|ウィンドウのデフォルト背景色を取得|
+|GetSelectionColor()|選択時の背景色を取得|
+|GetSelectionTextColor()|選択時のテキスト色を取得|
 |GetWindowMinSize WND OUT W,H|ウィンドウの最小サイズを取得(リサイズ用)|
 |SetWindowMinSize WND,W,H|ウィンドウの最小サイズを設定(リサイズ用)|
 |SetCapture(WND)|WNDに対してマウスキャプチャを開始,MouseMoveイベントが全てWNDに対して送られるようになる。但しマウスをクリックすると解除.返り値は前にキャプチャされたウィンドウ|
