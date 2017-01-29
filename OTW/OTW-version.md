@@ -1,6 +1,8 @@
 # OTW5.0-27
 ## 変更点
 * メニューが画面からはみ出さなくなった
+* AddSubMenuItem MENU,ITEM$,SUBMENU
+* DeleteWindowでウィンドウグループ周りの未実装部分を実装
 
 # OTW5.0-26
 ## 変更点
