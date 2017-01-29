@@ -3,7 +3,7 @@
 * メニューが画面からはみ出さなくなった
 * AddSubMenuItem MENU,ITEM$,SUBMENU
 * DeleteWindowでウィンドウグループ周りの未実装部分を実装
-* ActiveWindowでChFocusイベントが発生するようになった
+* NewWindowでChFocusイベントが発生するようになった
 
 # OTW5.0-26
 ## 変更点
