@@ -7,6 +7,8 @@
 * 連文節変換IMEがSetWindowCursorに対応
 * CalcWindowX(BASEWND,WND)
 * CalcWindowY(BASEWND,WND)
+* ボタンイベントのリピート処理がうまくいっていなかったので修正
+* ListBoxがボタンで項目を選択できるようになった
 
 # OTW5.0-27
 ## 変更点
