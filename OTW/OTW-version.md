@@ -1,9 +1,20 @@
+# OTW5.0-28
+## 変更点
+* TextBoxExのバグ修正/未実装部分実装
+* SetWindowProperty WND,PNAME$,VAL
+* SetWindowCursor(WND,X,Y)
+* GetWindowCursor WND OUT X,Y,ERR
+* 連文節変換IMEがSetWindowCursorに対応
+* CalcWindowX(BASEWND,WND)
+* CalcWindowY(BASEWND,WND)
+
 # OTW5.0-27
 ## 変更点
 * メニューが画面からはみ出さなくなった
 * AddSubMenuItem MENU,ITEM$,SUBMENU
 * DeleteWindowでウィンドウグループ周りの未実装部分を実装
 * NewWindowでChFocusイベントが発生するようになった
+* 連文節変換IME作った
 
 # OTW5.0-26
 ## 変更点
