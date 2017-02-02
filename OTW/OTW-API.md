@@ -105,6 +105,7 @@ COMMONは付ける
 |SetWindowProperty WND,PNAME$,VAL OUT ERR|実装依存のプロパティ設定、OTW5.0-28では"SHADOW"を指定すると影の有無を切り替えられる|
 |CalcWindowX(BASEWND,WND)|BASEWNDに対するWNDの位置を取得|
 |CalcWindowY(BASEWND,WND)|BASEWNDに対するWNDの位置を取得|
+|GetActiveWindow()|現在のアクティブウィンドウを取得|
 ### Graphic
 |関数|説明|
 |---|---|
