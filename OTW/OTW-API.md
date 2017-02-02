@@ -102,6 +102,9 @@ COMMONは付ける
 |SetCapture(WND)|WNDに対してマウスキャプチャを開始,MouseMoveイベントが全てWNDに対して送られるようになる。但しマウスをクリックすると解除.返り値は前にキャプチャされたウィンドウ|
 |GetCapture()|現在マウスキャプチャされているウィンドウを取得|
 |ReleaseCapture(WND)|WNDに対してのマウスキャプチャを終了,失敗すると0、成功すると1が返る|
+|SetWindowProperty WND,PNAME$,VAL OUT ERR|実装依存のプロパティ設定、OTW5.0-28では"SHADOW"を指定すると影の有無を切り替えられる|
+|CalcWindowX(BASEWND,WND)|BASEWNDに対するWNDの位置を取得|
+|CalcWindowY(BASEWND,WND)|BASEWNDに対するWNDの位置を取得|
 ### Graphic
 |関数|説明|
 |---|---|
