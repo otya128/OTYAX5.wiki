@@ -36,6 +36,7 @@ COMMONは付ける
 |SetControlMouseLeaveHandler(CTL,HANDLER$)|マウスが離れた時|||
 |SetControlResizeHandler(CTL,HANDLER$)|ウィンドウがリサイズされたとき||WH|
 |SetControlFrameHandler(CTL,HANDLER$)|ウィンドウフレーム周りのなんか|||
+|SetControlFramePainter(CTL,HANDLER$)|ウィンドウフレームの描画|||
 |SetControlChildWindowHandler(CTL,HANDLER$)|子ウィンドウから送られてくるイベントを受信|type|arg|
 
 ### ControlChildWindowHandler
