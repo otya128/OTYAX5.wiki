@@ -13,6 +13,7 @@
 * SetControlChildWindowHandler
 * 連文節変換IMEの変換精度の向上
 * OTWCLOCK(アナログ時計)を追加
+* FrontWindowでActiveにならなくなった
 
 # OTW5.0-27
 ## 変更点
