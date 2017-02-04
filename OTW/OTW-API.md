@@ -36,6 +36,20 @@ COMMONは付ける
 |SetControlMouseLeaveHandler(CTL,HANDLER$)|マウスが離れた時|||
 |SetControlResizeHandler(CTL,HANDLER$)|ウィンドウがリサイズされたとき||WH|
 |SetControlFrameHandler(CTL,HANDLER$)|ウィンドウフレーム周りのなんか|||
+|SetControlChildWindowHandler(CTL,HANDLER$)|子ウィンドウから送られてくるイベントを受信|type|arg|
+
+### ControlChildWindowHandler
+子ウィンドウに何か起こった時に呼ばれる
+#### type:WindowMaximumEvent()
+ウィンドウが最大化されようとしたときに送られる  
+argに対象ウィンドウ  
+rootウィンドウ
+#### type:WindowMinimumEvent()
+ウィンドウが最小化されようとしたときに送られる  
+argに対象ウィンドウ
+#### type:WindowActiveEvent()
+ウィンドウがアクティブになったときに贈られる
+argに対象ウィンドウ
 
 ### マウスの状態
 ```
