@@ -266,6 +266,7 @@ argに対象ウィンドウ
 |CheckMenu(MENU)|MENUが存在すればTRUE|
 |NewTopLevelMenuWindow CTL,NAME$,WIDTH,HEIGHT OUT WND,ERR||
 |ShowContextMenu MENU,WND|コンテキストメニューを表示|
+|AddSubMenuItem MENU,STR$,SUBMENU|メニューにサブメニューを追加|
 ## Window Group
 |関数|説明|
 |---|---|
