@@ -1,6 +1,6 @@
 # OTYA WINDOW SYSTEM(OTW)
 開発中
-(OTW5.0-22)
+(OTW5.0)
 ボタンもテキストボックスもみんなウィンドウ
 ## Control
 |関数|説明|
@@ -278,6 +278,16 @@ argに対象ウィンドウ
 |NewDialogBox(CTL,NAME$,WIDTH,HEIGHT,OWNER,FLAG)||
 |NewModalDialogBox(CTL,NAME$,WIDTH,HEIGHT,OWNER)|モーダルダイアログボックスを作成|
 |NewModelessDialogBox(CTL,NAME$,WIDTH,HEIGHT,OWNER)|モーダレスダイアログボックスを作成|
+
+## File dialog
+### OpenFileDialog(OWNER,TYPE$,ID)
+ファイルを開くダイアログを表示  
+TYPE$にファイル種別(TXT/DAT)  
+選択された場合IDをA1、ファイル名をA2$に入れてStrNotifが呼ばれる
+### SaveFileDialog(OWNER,TYPE$,ID)
+ファイル保存ダイアログを表示  
+TYPE$にファイル種別(TXT/DAT)  
+選択された場合IDをA1、ファイル名をA2$に入れてStrNotifが呼ばれる
 ## WindowOP
 ウィンドウに対しての操作を効率化する
 子ウィンドウを一々削除していたら再描画リクエストが一々確認されたりして非常に遅い
@@ -305,7 +315,6 @@ argに対象ウィンドウ
 |TextBoxExCut WND|クリップボードに切り取り|
 |TextBoxExPaste WND|クリップボードから貼り付け|
 ### RICHTEXTEDITOR
-OTW5.0-20現在実装途中
 
 |関数|説明|
 |---|---|
@@ -368,7 +377,7 @@ OTW5.0-20現在実装途中
 |関数|説明|
 |---|---|
 |GBeginDirect(WND)|直接描画を可能にする(GPSETなどが使える)|
-|GEndDirect(WND,X,Y,W,H)|直接描画を終了し、GBeginWindow(WND)をしてX,Y,W,Hに対し転送|
+|GCopyDirect(WND,X,Y,W,H,X3,Y3,MODE)|直接描画を終了し、GBeginWindow(WND)をして転送|
 
 ## フォント
 フォント周りのAPI
