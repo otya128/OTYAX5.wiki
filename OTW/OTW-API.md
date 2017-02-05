@@ -342,6 +342,25 @@ TYPE$にファイル種別(TXT/DAT)
 |RTESetAlignCenter WND||
 |RTESetAlignRight WND||
 |RTESetFontSize WND||
+
+#### RTENew RTE
+初期化
+#### RTEOpen RTE,FILE$ OUT ERR
+FILE$を開く
+#### RTESave RTE,FILE$ OUT ERR
+FILE$に保存する
+#### RTEClear WND
+インデントや見出しなどを消す
+#### RTEIndent WND,INDENT
+インデントをINDENT px増やす
+#### RTESetOrderedList WND
+* こういうリスト
+
+#### RTESetUnorderedList WND
+1. こういうリスト
+
+#### RTESetHeading WND,LEVEL
+LEVEL(1<=LEVEL<=6)見出しを付ける
 ## ダイアログ
 |関数|説明|
 |---|---|
