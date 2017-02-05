@@ -148,6 +148,7 @@ argに対象ウィンドウ
 |GTRIWindow WND,X,Y,X2,Y2,X3,Y3,COL||
 |GCIRCLEWindow WND,X,Y,R,COL||
 |GCIRCLE2Window WND,X,Y,R,S,E,F,COL||
+|GLOADImageWindow WND,X,Y,IMG,F|画像をウィンドウに描画|
 ## 標準GUI部品
 |関数|説明|
 |---|---|
@@ -364,11 +365,12 @@ TYPE$にファイル種別(TXT/DAT)
 |ClipboardGetFile OUT ISCUT,PATH$)|クリップボードに格納されたファイルを取得(無ければ空文字)ISCUTがTRUEならば切り取り|
 |ClipboardSetFile ISCUT,PATH$|クリップボードにファイルを格納、ISCUTがTRUEならば切り取り|
 ## Image
-**不完全実装**
 
 |関数|説明|
 |---|---|
-|NewImage WIDTH,HEIGHT OUT IMG,E|画像を作成|
+|NewImage ARRAY,WIDTH,HEIGHT OUT IMG,E|画像を作成|
+|LoadImage FILE$,W,H OUT IMG,E|画像を二次元配列DATファイルから読み込み|
+|GLOADImage X,Y,IMG,F|現在のグラフィック面にX,YにIMGを描画|
 |CheckImage(IMG)|画像が正常か確認|
 |DeleteImage(IMG)|画像を削除|
 
