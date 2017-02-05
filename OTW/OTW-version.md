@@ -14,6 +14,11 @@
 * 連文節変換IMEの変換精度の向上
 * OTWCLOCK(アナログ時計)を追加
 * FrontWindowでActiveにならなくなった
+* HideWindow/ShowWindowで子ウィンドウがあるとうまくいかない問題を修正
+* NewWindowのバグを修正
+* WindowMinMaxStyle()を追加
+* GetWindowStyle(WND)を追加
+* Windowの最大化/最小化が可能に
 
 # OTW5.0-27
 ## 変更点
