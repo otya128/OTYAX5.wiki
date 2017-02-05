@@ -68,7 +68,7 @@ argに対象ウィンドウ
 
 |関数|説明|
 |---|---|
-|GetRootWND()|ルートウィンドウを取得->GetRootWindow()にしたい|
+|GetRootWindow()|ルートウィンドウを取得|
 |CheckWindow(WND)|ウィンドウが正常化を確認|
 |WindowBackFlag()|NewWindowで指定するフラグ, ウィンドウを後ろに配置する|
 |WindowFrontFlag()|NewWindowで指定するフラグ, ウィンドウを前に配置する|
@@ -123,6 +123,7 @@ argに対象ウィンドウ
 |GetActiveWindow()|現在のアクティブウィンドウを取得|
 |MaximizeWindow(WND)|ウィンドウを最大化|
 |MinimizeWindow(WND)|ウィンドウを最小化|
+|GetWindowStyle(WND)|ウィンドウスタイルを取得|
 ### Graphic
 |関数|説明|
 |---|---|
