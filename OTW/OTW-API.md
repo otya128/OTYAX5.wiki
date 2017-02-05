@@ -124,6 +124,7 @@ argに対象ウィンドウ
 |MaximizeWindow(WND)|ウィンドウを最大化|
 |MinimizeWindow(WND)|ウィンドウを最小化|
 |GetWindowStyle(WND)|ウィンドウスタイルを取得|
+|GetWindowFrameSize WND OUT W1,H1,W2,H2,ERR|ウィンドウフレームサイズを取得|
 ### Graphic
 |関数|説明|
 |---|---|
