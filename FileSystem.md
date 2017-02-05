@@ -77,6 +77,12 @@ OUTFSをFSにしてOUTDATA$をDATA$にしてOUTPATH$をPATH$にする
 ### 書式
 > DEF FUNC FS,DATA$,PATH$ OUT TYPE$,ERR
 
+## FSSetGetSBFileHandler(FS,FUNC$)
+プチコンでのファイル名を取得
+### 書式
+> DEF FUNC FS,DATA$,PATH$ OUT FILE$,ERR
+
+FILE$にはプチコンで有効なファイル名(DAT:HOGE.GRP,TXT:HOGE.PRG)
 ## Mount(PATH$,FILESYSTEM$,DATA$)
 FILESYSTEM$をPATH$にマウント
 ## 戻り値
