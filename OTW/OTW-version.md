@@ -8,6 +8,12 @@
 * GLOADImage X,Y,IMG,Fを追加
 * GLOADImageWindow WND,X,Y,IMG,Fを追加
 * TextBoxExCut WNDを追加
+* RTEClear WND
+* RTEIndent WND,INDENT
+* RTESetOrderedList WND
+* RTESetUnorderedList WND
+* RTESetHeading WND,LEVEL
+
 
 # OTW5.0-29
 OTW5.0-28と混ざってる
@@ -35,7 +41,9 @@ OTW5.0-28と混ざってる
 * MaximizeWindow(WND)を追加
 * MinimizeWindow(WND)を追加
 * GetWindowFrameSize WND OUT W1,H1,W2,H2,ERRを追加
-
+* RTENew RTE
+* RTEOpen RTE,FILE$ OUT ERR
+* RTESave RTE,FILE$ OUT ERR
 # OTW5.0-27
 ## 変更点
 * メニューが画面からはみ出さなくなった
