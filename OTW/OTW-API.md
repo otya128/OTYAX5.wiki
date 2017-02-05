@@ -41,11 +41,11 @@ COMMONは付ける
 
 ### ControlChildWindowHandler
 子ウィンドウに何か起こった時に呼ばれる
-#### type:WindowMaximumEvent()
+#### type:WindowMaximizeEvent()
 ウィンドウが最大化されようとしたときに送られる  
 argに対象ウィンドウ  
 rootウィンドウ
-#### type:WindowMinimumEvent()
+#### type:WindowMinimizevent()
 ウィンドウが最小化されようとしたときに送られる  
 argに対象ウィンドウ
 #### type:WindowActiveEvent()
@@ -121,6 +121,8 @@ argに対象ウィンドウ
 |CalcWindowX(BASEWND,WND)|BASEWNDに対するWNDの位置を取得|
 |CalcWindowY(BASEWND,WND)|BASEWNDに対するWNDの位置を取得|
 |GetActiveWindow()|現在のアクティブウィンドウを取得|
+|MaximizeWindow(WND)|ウィンドウを最大化|
+|MinimizeWindow(WND)|ウィンドウを最小化|
 ### Graphic
 |関数|説明|
 |---|---|
