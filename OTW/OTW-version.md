@@ -19,6 +19,8 @@
 * WindowMinMaxStyle()を追加
 * GetWindowStyle(WND)を追加
 * Windowの最大化/最小化が可能に
+* MaximizeWindow(WND)を追加
+* MinimizeWindow(WND)を追加
 
 # OTW5.0-27
 ## 変更点
