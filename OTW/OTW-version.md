@@ -5,6 +5,9 @@
 * LoadImage FILE$,W,H OUT IMG,E
 * Link fileに画像を指定可能にした
 * デスクトップでlink fileに画像が指定されているとき画像を表示するようにした
+* GLOADImage X,Y,IMG,Fを追加
+* GLOADImageWindow WND,X,Y,IMG,Fを追加
+
 # OTW5.0-29
 OTW5.0-28と混ざってる
 # OTW5.0-28
