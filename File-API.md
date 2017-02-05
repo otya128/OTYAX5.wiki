@@ -34,10 +34,19 @@ PATH$のファイル名をNAME$に変更する
 |"*"|TXT|
 |"/"|ディレクトリ|
 
+## GetSBFile PATH$ OUT FILE$,ERR
+PATH$のプチコンでのファイル名を取得(DAT:HOGE.GRP,TXT:HOGE.PRG)
 ## GetHomeDir$()
 現在のホームディレクトリを取得
-## FileOpen NAME$ OUT FILE,ERR
-ファイルを開く
+## FileOpen NAME$,FLG OUT FILE,ERR
+ファイルを開く  
+FLGには以下のものを使用できる
+### FileReadFlag() (=1)
+読み出し
+### FileWriteFlag() (=2)
+書き込み
+### FileAppendFlag() (=4)
+追記
 ## FileWrite FILE,DAT$ OUT ERR
 ファイルにDAT$を書き込む
 ## FileRead FILE,LEN OUT DAT$,ERR
