@@ -1,5 +1,6 @@
 # OTW5.0-2B
 ## 変更点
+* RTESetHeading WND,LEVELの改善
 
 # OTW5.0-2A
 ## 変更点
