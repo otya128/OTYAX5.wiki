@@ -50,6 +50,7 @@ OTW5.0-28と混ざってる
 * RTENew RTE
 * RTEOpen RTE,FILE$ OUT ERR
 * RTESave RTE,FILE$ OUT ERR
+
 # OTW5.0-27
 ## 変更点
 * メニューが画面からはみ出さなくなった
