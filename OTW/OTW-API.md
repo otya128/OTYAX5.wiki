@@ -361,6 +361,13 @@ FILE$に保存する
 
 #### RTESetHeading WND,LEVEL
 LEVEL(1<=LEVEL<=6)見出しを付ける
+
+#### RTECopy WND
+コピー
+#### RTEPaste WND
+ペースト
+#### RTECut WND
+切り取り
 ## ダイアログ
 |関数|説明|
 |---|---|
@@ -372,7 +379,6 @@ LEVEL(1<=LEVEL<=6)見出しを付ける
 |MessageBoxNotifCancel()|キャンセルされたときにWNDへ送信される|
 |MessageBoxNotifID()|MessageBoxが閉じられたときにWNDへ送信されるNotifID|
 ## Clipboard
-**不完全実装**
 
 |関数|説明|
 |---|---|
@@ -383,6 +389,13 @@ LEVEL(1<=LEVEL<=6)見出しを付ける
 |ClipboardContaisFile()|クリップボードにファイルが格納されているか|
 |ClipboardGetFile OUT ISCUT,PATH$)|クリップボードに格納されたファイルを取得(無ければ空文字)ISCUTがTRUEならば切り取り|
 |ClipboardSetFile ISCUT,PATH$|クリップボードにファイルを格納、ISCUTがTRUEならば切り取り|
+|ClipboardSetData$ TYPE$,V$|クリップボードにTYPE$の文字列データを設定|
+|ClipboardGetData$ TYPE$ OUT DATA$,CONTAINS|クリップボードからTYPE$の文字列データを取得、CONTAINSがFALSEなら含まれていない|
+
+### ClipboardData
+### "RichText"
+リッチテキスト文字列が入っている
+
 ## Image
 
 |関数|説明|
