@@ -329,7 +329,7 @@ TYPE$にファイル種別(TXT/DAT)
 |RichTextItalic()|フラグ|
 |RichTextStrike()|フラグ|
 |RichTextUnderline()|フラグ|
-|RICHTEXTWindow WND,X,Y,C,STYLE,SIZE,COL|RICHTEXTを表示|
+|RICHTEXT X,Y,C,STYLE,SIZE,COL|RICHTEXTを表示|
 
 |関数|説明|
 |---|---|
@@ -368,6 +368,8 @@ LEVEL(1<=LEVEL<=6)見出しを付ける
 ペースト
 #### RTECut WND
 切り取り
+#### RTESelectAll WND
+すべて選択
 ## ダイアログ
 |関数|説明|
 |---|---|
