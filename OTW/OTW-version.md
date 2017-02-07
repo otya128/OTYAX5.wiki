@@ -13,6 +13,11 @@
 * RTESetOrderedList WND
 * RTESetUnorderedList WND
 * RTESetHeading WND,LEVEL
+* RTECopy WND
+* RTEPaste WND
+* RTECut WND
+* ClipboardSetData$ TYPE$,V$
+* ClipboardGetData$ TYPE$ OUT DATA$,CONTAINS
 
 
 # OTW5.0-29
