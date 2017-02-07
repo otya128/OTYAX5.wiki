@@ -8,16 +8,17 @@
 * GLOADImage X,Y,IMG,Fを追加
 * GLOADImageWindow WND,X,Y,IMG,Fを追加
 * TextBoxExCut WNDを追加
-* RTEClear WND
-* RTEIndent WND,INDENT
-* RTESetOrderedList WND
-* RTESetUnorderedList WND
-* RTESetHeading WND,LEVEL
-* RTECopy WND
-* RTEPaste WND
-* RTECut WND
-* ClipboardSetData$ TYPE$,V$
-* ClipboardGetData$ TYPE$ OUT DATA$,CONTAINS
+* RTEClear WNDを追加
+* RTEIndent WND,INDENTを追加
+* RTESetOrderedList WNDを追加
+* RTESetUnorderedList WNDを追加
+* RTESetHeading WND,LEVELを追加
+* RTECopy WNDを追加
+* RTEPaste WNDを追加
+* RTECut WNDを追加
+* ClipboardSetData$ TYPE$,V$を追加
+* ClipboardGetData$ TYPE$ OUT DATA$,CONTAINSを追加
+* RTESelectAll WNDを追加
 
 
 # OTW5.0-29
