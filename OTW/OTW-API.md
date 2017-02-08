@@ -370,6 +370,8 @@ LEVEL(1<=LEVEL<=6)見出しを付ける
 切り取り
 #### RTESelectAll WND
 すべて選択
+#### RTEAddTable WND,ROW,COL
+ROW行COL列の表を作成
 ## ダイアログ
 |関数|説明|
 |---|---|
