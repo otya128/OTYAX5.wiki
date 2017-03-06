@@ -258,7 +258,11 @@ argに対象ウィンドウ
 |GetNumUpDownValue(WND)|NumUpDownの値を取得|
 |SetNumUpDownRange WND,MIN,MAX|NumUpDownの範囲を設定|
 ### DropDownList (DROPDOWNLIST)
-未実装
+
+#### GetDropDownListControl()
+DropDownListのコントロールを取得
+#### GetDropDownListBox(WND)
+DropDownListのListBox WNDを取得(これに対して項目を追加する)
 
 ## Menu
 |関数|説明|
