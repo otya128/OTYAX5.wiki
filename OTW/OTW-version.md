@@ -1,4 +1,9 @@
+# OTW5.0-2C
+## 変更点
+* 高度サウンドユニットを利用した描画の試験実装
+
 # OTW5.0-2B
+リッチテキストボックスでテーブルを割と扱えるようにした
 ## 変更点
 * RTESetHeading WND,LEVELの改善
 * RTEAddTable WND,ROW,COLの追加
