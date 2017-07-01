@@ -48,3 +48,12 @@ INDEXには引数が終了した場所が入る。
 現在のプロセスの引数をARY$に書き込む。
 EXPANDをTRUEにすると配列の要素が足りなかった際に拡張するようになる。
 LENに引数数が入る。
+
+## HasChildProcess(PRC)
+PRCが子プロセスを持っていたらTRUE
+
+## GetProcessTime(PRC)
+PRCが使った時間(ms)
+
+## GetProcessElapsedTime(PRC)
+PRCが起動してからの時間(ms)
